@@ -30,7 +30,7 @@ After this lecture you can:
 <!--lab-->
 ## For Friday
 
-TD1: set up Python, download and clean the Eurostat file, compute figures.
+TD1: set up Python with the setup guide before Friday, then download and clean the Eurostat file, compute figures.
 
 - Notions: [Terminal and virtual environment](notion-terminal-venv.html), [HTTP: requests, responses, status codes](notion-http.html), [Reading and writing files](notion-python-files.html), [CSV files](notion-csv.html), [Open data and licences](notion-open-data.html), [Lists of dictionaries](notion-lists-dicts.html), [Comprehensions, min, max, sorted](notion-list-tools.html), [JSON](notion-json.html)
 - Recipes: [Set up a project](recipe-venv.html), [Download a file](recipe-download.html), [Filter a CSV file](recipe-clean-csv.html), [Compute figures and save them as JSON](recipe-stats-json.html)

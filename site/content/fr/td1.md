@@ -8,7 +8,7 @@ Vous allez télécharger de vraies données d'Eurostat (l'office statistique de 
 
 | Étape | Script (un fichier de code Python) | Il produit | Durée |
 |---|---|---|---|
-| 1 | aucun : installation | un environnement qui marche | 25 min |
+| 1 | aucun : vérifier l'installation | un environnement qui marche | 10 min |
 | 2 | `download.py` | `data/internet_use.csv` | 25 min |
 | 3 | aucun : lire les données | `notes.txt` | 15 min |
 | 4 | `clean.py` | `data/internet_use_clean.csv` | 55 min |
@@ -52,11 +52,13 @@ for row in rows:
     if number > 1000000:
         print(row["city"])             # Paris
 ```
-## Étape 1 · Installation (25 min)
+## Étape 1 · Vérifier l'installation (10 min)
 
 <p class="refs" markdown="1">**Notion :** [Terminal et environnement virtuel](notion-terminal-venv.html) · **Recette :** [Installer un projet](recipe-venv.html)</p>
 
 Un **terminal** est une fenêtre où l'on tape des commandes. Un **environnement virtuel** est un ensemble de paquets Python (du code écrit par d'autres) réservé à un projet.
+
+**Faites le [guide d'installation](setup.html) avant la séance** (environ 25 minutes chez vous). Ici, vous vérifiez seulement que tout fonctionne. Si ce n'est pas fait, suivez les étapes ci-dessous : cela prend environ 25 minutes et vous laisse moins de temps pour la suite.
 
 1. Cliquez sur **Télécharger les fichiers de départ (ZIP)** en haut de cette page, puis décompressez le fichier dans votre dossier de cours.
 2. Dans VS Code : **File → Open Folder** (Fichier → Ouvrir le dossier), choisissez le dossier `td1` (pas tout le dossier du cours).
@@ -139,6 +141,8 @@ python check.py
 ```
 
 **Vérification.** `Step 2` affiche `[OK]` et vous pouvez ouvrir `data/internet_use.csv`.
+
+**Si le téléchargement ne marche pas dans la salle** (par exemple parce que le réseau le bloque) : votre enseignant met le fichier `internet_use.csv` à disposition sur la plateforme du cours. Enregistrez-le dans le dossier `data`, gardez ce nom, et continuez à l'étape 3.
 <details markdown="1"><summary>Bloqué ?</summary>
 
 `OUTPUT.write_bytes(...)` : que mettre entre les parenthèses ? Si le message parle de connexion, vérifiez l'adresse et votre accès à Internet.

@@ -30,7 +30,7 @@ Après ce cours, vous savez :
 <!--lab-->
 ## Pour vendredi
 
-TD1 : préparer Python, télécharger et nettoyer le fichier Eurostat, calculer des chiffres.
+TD1 : installer Python avec le guide d'installation avant vendredi, puis télécharger et nettoyer le fichier Eurostat, calculer des chiffres.
 
 - Notions : [Terminal et environnement virtuel](notion-terminal-venv.html), [HTTP : requêtes, réponses, codes d'état](notion-http.html), [Lire et écrire des fichiers](notion-python-files.html), [Fichiers CSV](notion-csv.html), [Données ouvertes et licences](notion-open-data.html), [Listes de dictionnaires](notion-lists-dicts.html), [Compréhensions, min, max, sorted](notion-list-tools.html), [JSON](notion-json.html)
 - Recettes : [Installer un projet](recipe-venv.html), [Télécharger un fichier](recipe-download.html), [Filtrer un fichier CSV](recipe-clean-csv.html), [Calculer des chiffres et les enregistrer en JSON](recipe-stats-json.html)

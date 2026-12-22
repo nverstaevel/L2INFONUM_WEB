@@ -8,7 +8,7 @@ You will download real data from Eurostat (the statistics office of the European
 
 | Step | Script (a file of Python code) | It produces | Time |
 |---|---|---|---|
-| 1 | none: set up | a working environment | 25 min |
+| 1 | none: check your set-up | a working environment | 10 min |
 | 2 | `download.py` | `data/internet_use.csv` | 25 min |
 | 3 | none: read the data | `notes.txt` | 15 min |
 | 4 | `clean.py` | `data/internet_use_clean.csv` | 55 min |
@@ -52,11 +52,13 @@ for row in rows:
     if number > 1000000:
         print(row["city"])             # Paris
 ```
-## Step 1 · Set up (25 min)
+## Step 1 · Check your set-up (10 min)
 
 <p class="refs" markdown="1">**Notion:** [Terminal and virtual environment](notion-terminal-venv.html) · **Recipe:** [Set up a project](recipe-venv.html)</p>
 
 A **terminal** is a window where you type commands. A **virtual environment** is a private set of Python packages (code written by other people) for one project.
+
+**Do the [setup guide](setup.html) before the lab** (about 25 minutes at home). Here you only check that it works. If you have not done it yet, follow the steps below: it takes about 25 minutes and leaves you less time for the rest.
 
 1. Use the button **Download the starter files (ZIP)** at the top of this page, then unzip the file in your course folder.
 2. In VS Code: **File → Open Folder**, choose the folder `td1` (not the whole course folder).
@@ -139,6 +141,8 @@ python check.py
 ```
 
 **Check.** `Step 2` shows `[OK]` and you can open `data/internet_use.csv`.
+
+**If the download does not work in the room** (for example the network blocks it): your teacher shares the file `internet_use.csv` on the course platform. Save it in the folder `data`, keep this name, and go on with step 3.
 <details markdown="1"><summary>Stuck?</summary>
 
 `OUTPUT.write_bytes(...)`: what goes between the brackets? If the message is a connection error, check the address and your Internet access.
