@@ -88,7 +88,7 @@ Affichez les valeurs différentes d'une colonne : `print(set(row["age"] for row 
 
 </details>
 
-**Bloqué après 60 minutes ?** Prenez le fichier de secours `project/backup/co2_per_capita.csv` (émissions de CO₂ par personne, déjà nettoyé), copiez-le dans `data` et continuez. Citez-le comme indiqué dans `project/backup/README.md`.
+**Bloqué après 45 minutes ?** Prenez le fichier de secours `project/backup/co2_per_capita.csv` (émissions de CO₂ par personne, déjà nettoyé), copiez-le dans `data` et continuez. Citez-le comme indiqué dans `project/backup/README.md`.
 
 **Jalon.** Un CSV propre `country,year,value` dans le dossier `data`.
 

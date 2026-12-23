@@ -88,7 +88,7 @@ Print the different values of a column: `print(set(row["age"] for row in rows))`
 
 </details>
 
-**Stuck after 60 minutes?** Take the backup file `project/backup/co2_per_capita.csv` (CO₂ emissions per person, already clean), copy it into `data` and go on. Cite it as written in `project/backup/README.md`.
+**Stuck after 45 minutes?** Take the backup file `project/backup/co2_per_capita.csv` (CO₂ emissions per person, already clean), copy it into `data` and go on. Cite it as written in `project/backup/README.md`.
 
 **Milestone.** A clean CSV file `country,year,value` in the folder `data`.
 
