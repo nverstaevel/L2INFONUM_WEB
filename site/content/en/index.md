@@ -28,11 +28,13 @@ Tick a session when you have finished it. Ticks are saved in your browser only.
 
 | Assessment | Date | Weight |
 |---|---|---|
-| Individual written exam, 1 h 30 (HTML, CSS, Flask) | 16 March | 50% |
-| Mini-project: submission and demo | 19 March | 50% |
+| Individual written exam 1, on paper | 2 February | 50% |
+| Individual written exam 2, on paper, 1 h 30 (HTML, CSS, Flask) | 16 March | 50% |
 
-You may use the bilingual [glossary](glossary.html) during the written exam.
+The mini-project (TD8 to TD10) is **not graded**: it is practice for the exams.
+
+You may use the bilingual [glossary](glossary.html) during the written exams.
 
 ## Rules on AI tools
 
-You may use AI assistants to understand and to debug. You must be able to explain every line you submit, and mention substantial AI help in your README. The written exam is done without AI tools.
+You may use AI assistants to understand and to debug. You must be able to explain every line you submit, and mention substantial AI help in your README. The written exams are done without AI tools.

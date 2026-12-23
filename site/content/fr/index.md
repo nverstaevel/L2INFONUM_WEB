@@ -28,11 +28,13 @@ Cochez une séance une fois terminée. Les coches restent dans votre navigateur.
 
 | Épreuve | Date | Poids |
 |---|---|---|
-| Écrit individuel, 1 h 30 (HTML, CSS, Flask) | 16 mars | 50 % |
-| Mini-projet : rendu et démonstration | 19 mars | 50 % |
+| Écrit individuel 1, sur papier | 2 février | 50 % |
+| Écrit individuel 2, sur papier, 1 h 30 (HTML, CSS, Flask) | 16 mars | 50 % |
 
-Le [glossaire](glossary.html) bilingue est autorisé à l'examen écrit.
+Le mini-projet (TD8 à TD10) n'est **pas noté** : il sert d'entraînement pour les examens.
+
+Le [glossaire](glossary.html) bilingue est autorisé aux examens écrits.
 
 ## Règles sur les outils d'IA
 
-Les assistants IA sont autorisés pour comprendre et déboguer. Vous devez pouvoir expliquer chaque ligne rendue et signaler toute aide substantielle dans votre README. L'examen écrit se fait sans IA.
+Les assistants IA sont autorisés pour comprendre et déboguer. Vous devez pouvoir expliquer chaque ligne rendue et signaler toute aide substantielle dans votre README. Les examens écrits se font sans IA.
