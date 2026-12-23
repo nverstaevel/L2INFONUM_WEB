@@ -15,7 +15,7 @@ title: CM2 · HTML: structure and meaning
 **How do we structure a page about our data?**
 
 1. A page and its meaning
-2. Content
+2. Content and links
 3. Forms and quality
 <!--/plan-->
 

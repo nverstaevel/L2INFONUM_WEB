@@ -15,7 +15,7 @@ title: CM2 · HTML : structure et sens
 **Comment structurer une page sur nos données ?**
 
 1. Une page et son sens
-2. Le contenu
+2. Le contenu et les liens
 3. Formulaires et qualité
 <!--/plan-->
 

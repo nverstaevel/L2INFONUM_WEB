@@ -1,0 +1,6 @@
+<section id="en-nest">
+<p class="eyebrow">1 · HTML</p>
+<h2>Close in the right order</h2>
+<div class="split"><p class="code small">&lt;!-- Right: a box inside a box --&gt;<br>&lt;p&gt;Open &lt;strong&gt;every day&lt;/strong&gt;.&lt;/p&gt;<br>&lt;p&gt;Free entry.&lt;/p&gt;<br><br>&lt;!-- Wrong: strong is never closed --&gt;<br>&lt;p&gt;Open &lt;strong&gt;every day.&lt;/p&gt;<br>&lt;p&gt;Free entry.&lt;/p&gt;</p><div class="browser"><p class="bar">In the browser</p><div class="page" inert><p>Open <strong>every day</strong>.</p><p>Free entry.</p><hr><p>Open <strong>every day.</strong></p><p><strong>Free entry.</strong></p></div></div></div>
+<p>No error message: the browser guesses. Here the bold spreads to the next paragraph.</p>
+</section>

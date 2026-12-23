@@ -1,6 +1,6 @@
 <section id="fr-form">
 <p class="eyebrow">3 · FORMULAIRES</p>
 <h2>Recueillir une saisie</h2>
-<p class="code">&lt;form action="/search" method="get"&gt;<br>&nbsp; &lt;label for="country"&gt;Country&lt;/label&gt;<br>&nbsp; &lt;select id="country" name="country"&gt;<br>&nbsp; &nbsp; &lt;option value="FR"&gt;France&lt;/option&gt;<br>&nbsp; &lt;/select&gt;<br>&nbsp; &lt;label for="year"&gt;Year&lt;/label&gt;<br>&nbsp; &lt;input id="year" name="year" type="number" required&gt;<br>&nbsp; &lt;button type="submit"&gt;Show&lt;/button&gt;<br>&lt;/form&gt;</p>
-<p>name = la clé envoyée · for/id relient étiquette et champ</p>
+<div class="split"><p class="code small">&lt;form action="/books" method="get"&gt;<br>&nbsp; &lt;label for="genre"&gt;Genre&lt;/label&gt;<br>&nbsp; &lt;select id="genre" name="genre"&gt;<br>&nbsp; &nbsp; &lt;option value="novel"&gt;Novels&lt;/option&gt;<br>&nbsp; &nbsp; &lt;option value="comic"&gt;Comics&lt;/option&gt;<br>&nbsp; &lt;/select&gt;<br>&nbsp; &lt;label for="max"&gt;Pages (max)&lt;/label&gt;<br>&nbsp; &lt;input id="max" name="max"<br>&nbsp; &nbsp; &nbsp; &nbsp;  type="number" required&gt;<br>&nbsp; &lt;button type="submit"&gt;Search&lt;/button&gt;<br>&lt;/form&gt;</p><div class="browser"><p class="bar">Dans le navigateur</p><div class="page" inert><form> <label>Genre</label> <select> <option value="novel">Novels</option> <option value="comic">Comics</option> </select> <label>Pages (max)</label> <input type="number" required> <button type="submit">Search</button> </form></div></div></div>
+<p>for du label = id du champ : un clic sur le texte sélectionne le champ.</p>
 </section>

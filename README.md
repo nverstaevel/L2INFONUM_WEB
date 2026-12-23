@@ -13,8 +13,8 @@ Site: <https://nverstaevel.github.io/L2INFONUM_WEB/>
 
 ## Credits / Crédits
 
-Generated with an AI assistant, Claude Sonnet 5.5 by Anthropic, following the author's instructions. Token figures and details: [credits page](https://nverstaevel.github.io/L2INFONUM_WEB/en/credits.html).
-Généré avec un assistant d'IA, Claude Sonnet 5.5 d'Anthropic, selon les consignes de l'auteur. Tokens et détails : [page des crédits](https://nverstaevel.github.io/L2INFONUM_WEB/fr/credits.html).
+Generated with an AI assistant, Claude (Sonnet 5.5, then Opus 5.6) by Anthropic, following the author's instructions. Token figures and details: [credits page](https://nverstaevel.github.io/L2INFONUM_WEB/en/credits.html).
+Généré avec un assistant d'IA, Claude (Sonnet 5.5, puis Opus 5.6) d'Anthropic, selon les consignes de l'auteur. Tokens et détails : [page des crédits](https://nverstaevel.github.io/L2INFONUM_WEB/fr/credits.html).
 
 ## Licence
 

@@ -1,0 +1,6 @@
+<section id="fr-nest">
+<p class="eyebrow">1 · HTML</p>
+<h2>Fermer dans le bon ordre</h2>
+<div class="split"><p class="code small">&lt;!-- Right: a box inside a box --&gt;<br>&lt;p&gt;Open &lt;strong&gt;every day&lt;/strong&gt;.&lt;/p&gt;<br>&lt;p&gt;Free entry.&lt;/p&gt;<br><br>&lt;!-- Wrong: strong is never closed --&gt;<br>&lt;p&gt;Open &lt;strong&gt;every day.&lt;/p&gt;<br>&lt;p&gt;Free entry.&lt;/p&gt;</p><div class="browser"><p class="bar">Dans le navigateur</p><div class="page" inert><p>Open <strong>every day</strong>.</p><p>Free entry.</p><hr><p>Open <strong>every day.</strong></p><p><strong>Free entry.</strong></p></div></div></div>
+<p>Aucun message d'erreur : le navigateur devine. Ici, le gras déborde sur le paragraphe suivant.</p>
+</section>
