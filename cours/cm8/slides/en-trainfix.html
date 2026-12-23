@@ -1,0 +1,6 @@
+<section id="en-trainfix">
+<p class="eyebrow">3 · ANSWER</p>
+<h2>How it is marked</h2>
+<div class="split"><p class="code small">@app.route("/api/best")<br>def api_best():<br>&nbsp; &nbsp; row = max(DATA,<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; key=lambda r: r["loans"])<br>&nbsp; &nbsp; return jsonify(row)</p><div class="browser"><p class="bar">Example of marking</p><div class="fig"><table><tr><td>correct route and function</td><td>0.5</td></tr><tr><td>finds the right row</td><td>1</td></tr><tr><td>returns JSON</td><td>0.5</td></tr></table></div></div></div>
+<p>A loop that keeps the best row is also correct. A missing comma on paper is not a disaster: show your reasoning.</p>
+</section>

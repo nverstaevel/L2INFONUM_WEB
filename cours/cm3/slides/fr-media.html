@@ -1,6 +1,6 @@
 <section id="fr-media">
 <p class="eyebrow">3 · ADAPTATIF</p>
 <h2>Une page, plusieurs écrans</h2>
-<p class="code">&lt;meta name="viewport"<br>&nbsp; &nbsp; &nbsp; content="width=device-width, initial-scale=1"&gt;<br><br>@media (max-width: 600px) {<br>&nbsp; nav ul { flex-direction: column; }<br>}</p>
-<p>Les règles internes ne s’appliquent que sur écran étroit.</p>
+<div class="split"><p class="code small">&lt;!-- in head: use the real width --&gt;<br>&lt;meta name="viewport"<br>&nbsp; content="width=device-width, initial-scale=1"&gt;<br><br>nav ul { display: flex; gap: 1rem; }<br><br>@media (max-width: 600px) {<br>&nbsp; nav ul { flex-direction: column; }<br>}</p><div class="browser"><p class="bar">Ordinateur, puis téléphone</p><div class="page" inert><ul style="display:flex;gap:16px;list-style:none;padding:0"><li style="background:#14213d;color:white;padding:8px 18px">Home</li><li style="background:#14213d;color:white;padding:8px 18px">Hours</li><li style="background:#14213d;color:white;padding:8px 18px">Events</li></ul><p>City library, open every day.</p><div style="width:250px;border:6px solid #333;border-radius:18px;padding:14px"><ul style="display:flex;flex-direction:column;gap:8px;list-style:none;padding:0;margin:0"><li style="background:#14213d;color:white;padding:8px 18px">Home</li><li style="background:#14213d;color:white;padding:8px 18px">Hours</li><li style="background:#14213d;color:white;padding:8px 18px">Events</li></ul><p style="margin:10px 0 0">Open every day.</p></div></div></div></div>
+<p><strong>Media query</strong> : les règles à l'intérieur ne s'appliquent que si l'écran fait 600px de large ou moins.</p>
 </section>

@@ -1,6 +1,6 @@
 <section id="fr-template">
 <p class="eyebrow">2 · GABARITS</p>
 <h2>Une page à trous</h2>
-<p class="code"># app.py<br>@app.route("/")<br>def home():<br>&nbsp; &nbsp; return render_template("home.html", city="Toulouse")<br><br>&lt;!-- templates/home.html --&gt;<br>&lt;h1&gt;Library of {{ city }}&lt;/h1&gt;</p>
-<p>{{ city }} est remplacé par la valeur donnée en Python.</p>
+<div class="split"><p class="code small"># app.py<br>@app.route("/branch")<br>def branch():<br>&nbsp; &nbsp; return render_template(<br>&nbsp; &nbsp; &nbsp; &nbsp; "branch.html",<br>&nbsp; &nbsp; &nbsp; &nbsp; city="Toulouse", hours="10 to 18")<br><br>&lt;!-- templates/branch.html --&gt;<br>&lt;h1&gt;Library of {{ city }}&lt;/h1&gt;<br>&lt;p&gt;Open from {{ hours }}&lt;/p&gt;<br>&lt;p&gt;Phone: {{ phone }}&lt;/p&gt;</p><div class="browser"><p class="bar">Dans le navigateur : /branch</p><div class="page" inert><h1>Library of Toulouse</h1><p>Open from 10 to 18</p><p>Phone: </p></div></div></div>
+<p>Un <strong>gabarit</strong> est une page HTML avec des trous {{ … }}. Un trou sans valeur reste vide : aucun message d'erreur.</p>
 </section>

@@ -1,0 +1,5 @@
+<section id="fr-bug2fix">
+<p class="eyebrow">2 · RÉPONSE</p>
+<h2>Une erreur bruyante, une erreur muette</h2>
+<div class="split"><p class="code small">def today():<br>&nbsp; &nbsp; day = "Monday"<br>&nbsp; &nbsp; return render_template("today.html",<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  day=day)</p><p class="code small">&lt;p&gt;Today is {{ day }}&lt;/p&gt;<br><br><br>1. return was missing: 500<br>2. day in Python, date in the page:<br>&nbsp;  an empty hole, no message</p></div>
+</section>

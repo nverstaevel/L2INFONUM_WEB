@@ -1,0 +1,6 @@
+<section id="fr-exbfix">
+<p class="eyebrow">2 · RÉPONSE</p>
+<h2>Le même nom partout</h2>
+<div class="split"><p class="code small"># app.py<br>@app.route("/room/&lt;number&gt;")<br>def room(number):<br>&nbsp; &nbsp; return render_template("room.html",<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  number=number)</p><p class="code small">&lt;!-- templates/room.html --&gt;<br>&lt;h1&gt;Room {{ number }}&lt;/h1&gt;<br>&lt;p&gt;Please be quiet.&lt;/p&gt;</p></div>
+<p>number=number : à gauche le nom dans le gabarit, à droite la variable Python.</p>
+</section>

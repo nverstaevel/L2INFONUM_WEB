@@ -1,6 +1,6 @@
 <section id="fr-session">
 <p class="eyebrow">2 · SESSIONS</p>
-<h2>Se souvenir d’un visiteur</h2>
-<p class="code">app.secret_key = "change-me"<br><br>codes = session.get("favourites", [])<br>if code not in codes:<br>&nbsp; &nbsp; session["favourites"] = codes + [code]</p>
-<p>HTTP oublie tout entre deux requêtes.</p>
+<h2>Se souvenir d'une liste</h2>
+<div class="split"><p class="code small">app.secret_key = "change-me"<br><br>items = session.get("basket", [])<br>if item not in items:<br>&nbsp; &nbsp; items = items + [item]<br>&nbsp; &nbsp; session["basket"] = items<br><br>text = ", ".join(items)</p><div class="browser"><p class="bar">Trois clics</p><p class="term">add FR&nbsp; &nbsp; ["FR"]<br>add ES&nbsp; &nbsp; ["FR", "ES"]<br>add FR&nbsp; &nbsp; ["FR", "ES"]</p></div></div>
+<p>La première fois, le panier n'existe pas : get donne une liste vide. La clé secrète signe le cookie : le visiteur peut le lire, pas le modifier.</p>
 </section>

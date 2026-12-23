@@ -1,0 +1,6 @@
+<section id="fr-wait">
+<p class="eyebrow">2 · JSON</p>
+<h2>JavaScript n'attend pas</h2>
+<div class="split"><p class="code small">console.log("A: I ask for the file");<br><br>fetch("data/summary.json")<br>&nbsp; .then(response =&gt; response.json())<br>&nbsp; .then(summary =&gt; {<br>&nbsp; &nbsp; console.log("B: I have the data");<br>&nbsp; });<br><br>console.log("C: I go on");</p><div class="browser"><p class="bar">Dans la console</p><p class="term">A: I ask for the file<br>C: I go on<br>B: I have the data</p></div></div>
+<p>fetch donne une <strong>promesse</strong> : une réponse qui viendra plus tard. Le code qui utilise les données va dans then.</p>
+</section>

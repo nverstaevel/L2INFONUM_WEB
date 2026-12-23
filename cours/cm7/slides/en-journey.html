@@ -1,0 +1,6 @@
+<section id="en-journey">
+<p class="eyebrow">2 · FETCH</p>
+<h2>In which order?</h2>
+<table><tr><th></th><th>Request</th><th>Answered by</th><th>Then</th></tr><tr><td>1</td><td>GET /</td><td>Flask, a template</td><td>the page is shown, without a chart</td></tr><tr><td>2</td><td>GET /static/chart.js</td><td>Flask, a file</td><td>the script starts</td></tr><tr><td>3</td><td>GET /api/loans?branch=north</td><td>your Python function</td><td>the chart is drawn</td></tr><tr><td>4</td><td>GET /api/loans?branch=south</td><td>your Python function</td><td>after a click: only the chart changes</td></tr></table>
+<p>Four requests for one screen. You will see them in the Network tab.</p>
+</section>

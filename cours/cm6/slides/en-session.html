@@ -1,6 +1,6 @@
 <section id="en-session">
 <p class="eyebrow">2 · SESSIONS</p>
-<h2>Remembering a visitor</h2>
-<p class="code">app.secret_key = "change-me"<br><br>codes = session.get("favourites", [])<br>if code not in codes:<br>&nbsp; &nbsp; session["favourites"] = codes + [code]</p>
-<p>HTTP forgets everything between two requests.</p>
+<h2>Remember a list</h2>
+<div class="split"><p class="code small">app.secret_key = "change-me"<br><br>items = session.get("basket", [])<br>if item not in items:<br>&nbsp; &nbsp; items = items + [item]<br>&nbsp; &nbsp; session["basket"] = items<br><br>text = ", ".join(items)</p><div class="browser"><p class="bar">Three clicks</p><p class="term">add FR&nbsp; &nbsp; ["FR"]<br>add ES&nbsp; &nbsp; ["FR", "ES"]<br>add FR&nbsp; &nbsp; ["FR", "ES"]</p></div></div>
+<p>The first time, the basket does not exist: get gives an empty list. The secret key signs the cookie: the visitor can read it, not change it.</p>
 </section>

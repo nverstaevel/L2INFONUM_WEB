@@ -11,7 +11,7 @@ Cours de **Nicolas Verstaevel**, Université Toulouse Capitole, L2 Numérique et
 | Élément | Valeur |
 |---|---|
 | Fournisseur | Anthropic |
-| Modèle | Claude Sonnet 5.5 (`claude-sonnet-5-5`), puis Claude Opus 5.6 (`claude-opus-5-6`) pour la révision de décembre 2026 (TD2, CM2), tel qu'enregistré dans l'historique du dépôt |
+| Modèle | Claude Sonnet 5.5 (`claude-sonnet-5-5`), puis Claude Opus 5.6 (`claude-opus-5-6`) pour la révision de décembre 2026 (TD2, CM1 à CM8), tel qu'enregistré dans l'historique du dépôt |
 | Dates | à partir du 25 novembre 2026 |
 
 Un contenu généré par une IA peut contenir des erreurs. Si vous en trouvez une, signalez-la à votre enseignant.

@@ -1,6 +1,7 @@
 <section id="fr-list">
 <p class="eyebrow">1 · GABARITS</p>
 <h2>Afficher plusieurs lignes</h2>
-<p class="code">lines = []<br>for row in DATA:<br>&nbsp; &nbsp; if row["country"] == country:<br>&nbsp; &nbsp; &nbsp; &nbsp; lines.append(f"{row['year']}&nbsp; {row['value']}")<br>results = "\n".join(lines)<br><br>&lt;pre&gt;{{ results }}&lt;/pre&gt;</p>
-<p>Dans ce cours : {{ variable }} uniquement, pas de boucle dans les gabarits.</p>
+<div class="split"><p class="code small">lines = []<br>for book in BOOKS:<br>&nbsp; &nbsp; if book["branch"] == branch:<br>&nbsp; &nbsp; &nbsp; &nbsp; lines.append(<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; f"{book['title']}&nbsp; {book['year']}")<br>results = "\n".join(lines)<br>return render_template("list.html",<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  results=results)<br><br>&lt;!-- list.html --&gt;<br>&lt;pre&gt;{{ results }}&lt;/pre&gt;</p><div class="browser"><p class="bar">Dans le navigateur</p><div class="page" inert><pre style="font-size:28px">Emma  1815
+Dune  1965</pre></div></div></div>
+<p>Python fabrique un seul texte ; le gabarit l'affiche. pre conserve les retours à la ligne (\n).</p>
 </section>

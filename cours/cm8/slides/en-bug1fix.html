@@ -1,0 +1,6 @@
+<section id="en-bug1fix">
+<p class="eyebrow">2 · ANSWER</p>
+<h2>No name, no data</h2>
+<div class="split"><p class="code small">&lt;form action="/city" method="get"&gt;<br>&nbsp; &lt;label for="town"&gt;City&lt;/label&gt;<br>&nbsp; &lt;input id="town" name="town"<br>&nbsp; &nbsp; &nbsp; &nbsp;  type="text"&gt;<br>&nbsp; &lt;button type="submit"&gt;Send&lt;/button&gt;<br>&lt;/form&gt;</p><p class="code small">1. for="city" but id="town":<br>&nbsp;  the label is not linked<br><br>2. no name: the value is never sent<br><br>Also: the form element was not shown</p></div>
+<p>The second mistake explains the symptom. The first one is a problem of accessibility.</p>
+</section>

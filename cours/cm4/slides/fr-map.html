@@ -1,6 +1,6 @@
 <section id="fr-map">
 <p class="eyebrow">1 · JAVASCRIPT</p>
-<h2>Fonctions et map</h2>
-<p class="code">const history = [<br>&nbsp; { year: 2024, value: 94.14 },<br>&nbsp; { year: 2025, value: 94.98 }<br>];<br>const labels = history.map(p =&gt; p.year);&nbsp;  // [2024, 2025]<br>const values = history.map(p =&gt; p.value);</p>
-<p>p =&gt; p.year est une petite fonction.</p>
+<h2>map : transformer chaque élément</h2>
+<div class="split"><p class="code small">const history = [<br>&nbsp; { year: 2024, value: 94.14 },<br>&nbsp; { year: 2025, value: 94.98 }<br>];<br><br>const labels = history.map(p =&gt; p.year);<br>const values = history.map(p =&gt; p.value);<br><br>console.log(labels);<br>console.log(values);</p><div class="browser"><p class="bar">Dans la console</p><p class="term">[2024, 2025]<br>[94.14, 94.98]</p></div></div>
+<p>Un graphique a besoin de deux tableaux : les étiquettes et les valeurs. map les fabrique. Python : [p["year"] for p in history]</p>
 </section>

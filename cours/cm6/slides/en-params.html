@@ -1,6 +1,6 @@
 <section id="en-params">
 <p class="eyebrow">1 · PARAMETERS</p>
 <h2>Path or query string</h2>
-<p class="code"># /country/FR<br>@app.route("/country/&lt;code&gt;")<br>def country(code): ...<br><br># /search?country=FR&amp;minimum=90<br>country = request.args.get("country", "")<br>minimum = request.args.get("minimum", 0, type=float)</p>
-<p>get never crashes when the parameter is missing.</p>
+<div class="split"><p class="code small">@app.route("/book/&lt;title&gt;")<br>def book(title): ...<br><br>@app.route("/search")<br>def search():<br>&nbsp; &nbsp; city = request.args.get("city", "")<br>&nbsp; &nbsp; limit = request.args.get("limit", 10,<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  type=int)</p><div class="browser"><p class="bar">Address, then values</p><p class="term">/book/emma<br>&nbsp;  title = "emma"<br><br>/search?city=lyon&amp;limit=5<br>&nbsp;  city = "lyon"&nbsp;  limit = 5<br><br>/search<br>&nbsp;  city = ""&nbsp; &nbsp; &nbsp;  limit = 10</p></div></div>
+<p>The path names one thing. The <strong>query string</strong>, after ?, filters or sets options.</p>
 </section>

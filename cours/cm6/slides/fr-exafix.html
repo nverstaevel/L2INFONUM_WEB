@@ -1,0 +1,6 @@
+<section id="fr-exafix">
+<p class="eyebrow">1 · RÉPONSE</p>
+<h2>Les noms doivent correspondre exactement</h2>
+<table><tr><th>Adresse</th><th>city</th><th>limit</th></tr><tr><td>/search?city=paris&amp;limit=5</td><td>"PARIS"</td><td>5</td></tr><tr><td>/search?limit=two</td><td>""</td><td>10 (two n'est pas un nombre)</td></tr><tr><td>/search?City=nice</td><td>"" (City n'est pas city)</td><td>10</td></tr></table>
+<p>Encore une fois, aucun message d'erreur, seulement un résultat vide. Dans le doute, affichez les valeurs : print(city, limit)</p>
+</section>

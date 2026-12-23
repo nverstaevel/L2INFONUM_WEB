@@ -1,0 +1,8 @@
+<section id="en-xss">
+<p class="eyebrow">3 · SECURITY</p>
+<h2>What if a visitor types code?</h2>
+<p>Someone writes this comment on your site:</p>
+<p class="big">&lt;script&gt;alert(1)&lt;/script&gt;</p>
+<table><tr><th>The template</th><th>What happens for the other visitors</th></tr><tr><td>{{ comment }}: normal</td><td>the text is shown, nothing runs</td></tr><tr><td>escaping turned off</td><td>the code runs in <strong>their</strong> browser: it can read the page or change it</td></tr></table>
+<p>This attack is called <strong>XSS</strong> (cross-site scripting). It belongs to “Injection”, number 5 in the OWASP Top 10 of web risks (2025).</p>
+</section>

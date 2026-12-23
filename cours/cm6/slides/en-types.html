@@ -1,0 +1,6 @@
+<section id="en-types">
+<p class="eyebrow">1 · PARAMETERS</p>
+<h2>Everything arrives as text</h2>
+<table><tr><th>Code</th><th>?limit=5</th><th>?limit=two</th><th>(absent)</th></tr><tr><td>request.args["limit"]</td><td>"5"</td><td>"two"</td><td>error 400</td></tr><tr><td>request.args.get("limit", 10)</td><td>"5"</td><td>"two"</td><td>10</td></tr><tr><td>request.args.get("limit", 10, type=int)</td><td>5</td><td>10</td><td>10</td></tr></table>
+<p>The last line is the safe one: a number, or the default value. The visitor can type anything in the address.</p>
+</section>

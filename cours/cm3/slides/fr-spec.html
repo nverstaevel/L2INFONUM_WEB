@@ -1,6 +1,6 @@
 <section id="fr-spec">
 <p class="eyebrow">1 · SPÉCIFICITÉ</p>
-<h2>Quelle couleur gagne ?</h2>
-<p class="code">p&nbsp; &nbsp; &nbsp; &nbsp; { color: black; }<br>.note&nbsp; &nbsp; { color: blue; }<br>#warning { color: red; }<br>p&nbsp; &nbsp; &nbsp; &nbsp; { color: green; }<br><br>&lt;p id="warning" class="note"&gt;Hello&lt;/p&gt;</p>
-<p>Prévoir d’abord, vérifier ensuite dans les outils de développement.</p>
+<h2>Quand deux règles se contredisent</h2>
+<div class="split"><p class="code small">p&nbsp; &nbsp; &nbsp; { color: gray; }<br>.promo { color: green; }<br>#price { color: darkred; }<br>p&nbsp; &nbsp; &nbsp; { color: blue; }<br><br>&lt;p&gt;Ticket&lt;/p&gt;<br>&lt;p class="promo"&gt;Student ticket&lt;/p&gt;<br>&lt;p class="promo" id="price"&gt;5 euros&lt;/p&gt;</p><div class="browser"><p class="bar">Dans le navigateur</p><div class="page" inert><p style="color:blue">Ticket</p><p style="color:green">Student ticket</p><p style="color:darkred">5 euros</p></div></div></div>
+<p><strong>Spécificité</strong> : l'id bat la classe, la classe bat l'élément. À poids égal : la dernière règle gagne.</p>
 </section>

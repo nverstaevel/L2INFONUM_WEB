@@ -1,0 +1,6 @@
+<section id="en-exbfix">
+<p class="eyebrow">3 · ANSWER</p>
+<h2>Three links in the chain</h2>
+<table><tr><th>Mistake</th><th>What you would see</th><th>Repair</th></tr><tr><td>methods is missing</td><td>405 Method Not Allowed</td><td>methods=["GET", "POST"]</td></tr><tr><td>name="title" but get("book")</td><td>an empty book is added</td><td>request.form.get("title", "")</td></tr><tr><td>no secret key</td><td>500, and a message about the secret key</td><td>app.secret_key = "…"</td></tr></table>
+<p>Two of them show an error. The second one is silent: these are the longest to find.</p>
+</section>

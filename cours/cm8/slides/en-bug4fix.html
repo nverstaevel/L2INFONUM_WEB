@@ -1,0 +1,6 @@
+<section id="en-bug4fix">
+<p class="eyebrow">2 · ANSWER</p>
+<h2>The parent, and the dot</h2>
+<div class="split"><p class="code small">.menu { display: flex;<br>&nbsp; &nbsp; &nbsp; &nbsp; gap: 1rem; }<br><br>@media (max-width: 600px) {<br>&nbsp; .menu { flex-direction: column; }<br>}</p><p class="code small">1. flex goes on the parent (ul),<br>&nbsp;  not on li<br><br>2. .menu is a class: the dot is<br>&nbsp;  missing in the media query</p></div>
+<p>CSS never shows an error message: use Inspect to see which rules apply.</p>
+</section>

@@ -1,6 +1,6 @@
 <section id="fr-params">
 <p class="eyebrow">1 · PARAMÈTRES</p>
 <h2>Chemin ou chaîne de requête</h2>
-<p class="code"># /country/FR<br>@app.route("/country/&lt;code&gt;")<br>def country(code): ...<br><br># /search?country=FR&amp;minimum=90<br>country = request.args.get("country", "")<br>minimum = request.args.get("minimum", 0, type=float)</p>
-<p>get ne plante pas si le paramètre manque.</p>
+<div class="split"><p class="code small">@app.route("/book/&lt;title&gt;")<br>def book(title): ...<br><br>@app.route("/search")<br>def search():<br>&nbsp; &nbsp; city = request.args.get("city", "")<br>&nbsp; &nbsp; limit = request.args.get("limit", 10,<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  type=int)</p><div class="browser"><p class="bar">Adresse, puis valeurs</p><p class="term">/book/emma<br>&nbsp;  title = "emma"<br><br>/search?city=lyon&amp;limit=5<br>&nbsp;  city = "lyon"&nbsp;  limit = 5<br><br>/search<br>&nbsp;  city = ""&nbsp; &nbsp; &nbsp;  limit = 10</p></div></div>
+<p>Le chemin désigne une chose. La <strong>chaîne de requête</strong>, après ?, filtre ou règle des options.</p>
 </section>

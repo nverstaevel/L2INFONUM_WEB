@@ -1,6 +1,6 @@
 <section id="fr-post">
 <p class="eyebrow">2 · FORMULAIRES</p>
-<h2>Traiter un POST</h2>
-<p class="code">@app.route("/favourites", methods=["GET", "POST"])<br>def favourites():<br>&nbsp; &nbsp; if request.method == "POST":<br>&nbsp; &nbsp; &nbsp; &nbsp; code = request.form.get("country", "").upper()<br>&nbsp; &nbsp; &nbsp; &nbsp; ...<br>&nbsp; &nbsp; return render_template("favourites.html",<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  favourites=text)</p>
-<p>request.args pour GET · request.form pour POST</p>
+<h2>Recevoir un formulaire POST</h2>
+<div class="split"><p class="code small">@app.route("/basket",<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  methods=["GET", "POST"])<br>def basket():<br>&nbsp; &nbsp; if request.method == "POST":<br>&nbsp; &nbsp; &nbsp; &nbsp; item = request.form.get("item", "")<br>&nbsp; &nbsp; &nbsp; &nbsp; ...<br>&nbsp; &nbsp; return render_template("basket.html",<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  text=text)</p><div class="browser"><p class="bar">Deux façons d'envoyer</p><div class="fig"><table><tr><th></th><th>GET</th><th>POST</th></tr><tr><td>sert à</td><td>chercher</td><td>ajouter, modifier</td></tr><tr><td>données dans</td><td>l'adresse</td><td>le corps</td></tr><tr><td>Flask</td><td>args</td><td>form</td></tr><tr><td>recharger</td><td>sans effet</td><td>renvoie</td></tr></table></div></div></div>
+<p>Sans methods=[…], Flask n'accepte que GET : le formulaire reçoit l'erreur 405.</p>
 </section>

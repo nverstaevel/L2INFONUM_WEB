@@ -11,7 +11,7 @@ Course by **Nicolas Verstaevel**, Université Toulouse Capitole, L2 Digital Stud
 | Item | Value |
 |---|---|
 | Provider | Anthropic |
-| Model | Claude Sonnet 5.5 (`claude-sonnet-5-5`), then Claude Opus 5.6 (`claude-opus-5-6`) for the December 2026 revision (TD2, CM2), as recorded in the repository history |
+| Model | Claude Sonnet 5.5 (`claude-sonnet-5-5`), then Claude Opus 5.6 (`claude-opus-5-6`) for the December 2026 revision (TD2, lectures CM1 to CM8), as recorded in the repository history |
 | Dates | from 25 November 2026 |
 
 AI-generated content can contain mistakes. If you find one, tell your teacher.

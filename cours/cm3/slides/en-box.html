@@ -1,6 +1,6 @@
 <section id="en-box">
 <p class="eyebrow">2 · BOX MODEL</p>
-<h2>Content, padding, border, margin</h2>
-<p class="code">.card {<br>&nbsp; width: 300px;<br>&nbsp; padding: 10px;<br>&nbsp; border: 2px solid;<br>&nbsp; margin: 20px;<br>}<br>/* visible width = 300 + 20 + 4 = 324px */<br>/* box-sizing: border-box; -&gt; 300px */</p>
-<p>The margin is outside the visible box.</p>
+<h2>Every element is a box</h2>
+<div class="split"><p class="code small">.card {<br>&nbsp; width: 300px;<br>&nbsp; padding: 10px;<br>&nbsp; border: 2px solid;<br>&nbsp; margin: 20px;<br>}<br><br>/* visible width:<br>&nbsp;  300 + 2 x 10 + 2 x 2 = 324px */</p><div class="browser"><p class="bar">From the inside to the outside</p><div class="fig"><div style="background:#F7F1F2;padding:34px;text-align:center;font-size:26px;color:#241C1E">margin · 20px<div style="background:#B5052A;color:#FFFFFF;padding:26px">border · 2px<div style="background:#F3C9D1;color:#241C1E;padding:30px">padding · 10px<div style="background:#FFFFFF;padding:30px">content · 300px</div></div></div></div></div></div></div>
+<p>padding: space inside the border. margin: space outside, not part of the visible width.</p>
 </section>

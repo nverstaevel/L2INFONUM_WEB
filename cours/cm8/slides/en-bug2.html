@@ -1,6 +1,6 @@
 <section id="en-bug2">
 <p class="eyebrow">2 · BUG HUNT 2</p>
 <h2>Find two errors</h2>
-<p class="code">@app.route("/hello/&lt;name&gt;")<br>def hello():<br>&nbsp; &nbsp; return render_template("hello.html")<br><br># hello.html<br>&lt;p&gt;Hello {{ name }}&lt;/p&gt;</p>
-<p>The page crashes. Then it shows no name.</p>
+<div class="split"><p class="code small"># app.py<br>@app.route("/today")<br>def today():<br>&nbsp; &nbsp; day = "Monday"<br>&nbsp; &nbsp; render_template("today.html", day=day)</p><p class="code small">&lt;!-- templates/today.html --&gt;<br>&lt;h1&gt;Opening hours&lt;/h1&gt;<br>&lt;p&gt;Today is {{ date }}&lt;/p&gt;</p></div>
+<p>First the page shows the error 500. After a first repair, it shows “Today is” and nothing else.</p>
 </section>

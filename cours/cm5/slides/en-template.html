@@ -1,6 +1,6 @@
 <section id="en-template">
 <p class="eyebrow">2 · TEMPLATES</p>
 <h2>A page with holes</h2>
-<p class="code"># app.py<br>@app.route("/")<br>def home():<br>&nbsp; &nbsp; return render_template("home.html", city="Toulouse")<br><br>&lt;!-- templates/home.html --&gt;<br>&lt;h1&gt;Library of {{ city }}&lt;/h1&gt;</p>
-<p>{{ city }} is replaced by the value given in Python.</p>
+<div class="split"><p class="code small"># app.py<br>@app.route("/branch")<br>def branch():<br>&nbsp; &nbsp; return render_template(<br>&nbsp; &nbsp; &nbsp; &nbsp; "branch.html",<br>&nbsp; &nbsp; &nbsp; &nbsp; city="Toulouse", hours="10 to 18")<br><br>&lt;!-- templates/branch.html --&gt;<br>&lt;h1&gt;Library of {{ city }}&lt;/h1&gt;<br>&lt;p&gt;Open from {{ hours }}&lt;/p&gt;<br>&lt;p&gt;Phone: {{ phone }}&lt;/p&gt;</p><div class="browser"><p class="bar">In the browser: /branch</p><div class="page" inert><h1>Library of Toulouse</h1><p>Open from 10 to 18</p><p>Phone: </p></div></div></div>
+<p>A <strong>template</strong> is an HTML page with holes {{ … }}. A hole without a value stays empty: no error message.</p>
 </section>

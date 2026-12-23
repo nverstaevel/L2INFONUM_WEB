@@ -1,0 +1,6 @@
+<section id="fr-notfound">
+<p class="eyebrow">1 · API</p>
+<h2>Rien trouvé : le dire correctement</h2>
+<div class="split"><p class="code small">if not rows:<br>&nbsp; &nbsp; return jsonify(error="No data"), 404<br>return jsonify(rows)</p><div class="browser"><p class="bar">Dans le navigateur : /api/loans?branch=east</p><p class="term">{"error":"No data"}<br><br>status: 404</p></div></div>
+<p>Le nombre 404 est pour les programmes ; le texte est pour les humains. Une liste vide [] avec le code 200 voudrait dire « tout va bien ».</p>
+</section>

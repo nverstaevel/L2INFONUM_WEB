@@ -1,6 +1,6 @@
 <section id="fr-api">
 <p class="eyebrow">1 · API</p>
-<h2>Une route filtrable</h2>
-<p class="code">@app.route("/api/data")<br>def api_data():<br>&nbsp; &nbsp; country = request.args.get("country", "FR").upper()<br>&nbsp; &nbsp; rows = [r for r in DATA if r["country"] == country]<br>&nbsp; &nbsp; if not rows:<br>&nbsp; &nbsp; &nbsp; &nbsp; return jsonify(error="No data"), 404<br>&nbsp; &nbsp; return jsonify(rows)</p>
-<p>/api/data?country=FR</p>
+<h2>Une route qui répond en JSON</h2>
+<div class="split"><p class="code small">@app.route("/api/loans")<br>def api_loans():<br>&nbsp; &nbsp; branch = request.args.get("branch",<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; "north")<br>&nbsp; &nbsp; rows = []<br>&nbsp; &nbsp; for r in DATA:<br>&nbsp; &nbsp; &nbsp; &nbsp; if r["branch"] == branch:<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; rows.append(r)<br>&nbsp; &nbsp; return jsonify(rows)</p><div class="browser"><p class="bar">Dans le navigateur : /api/loans</p><p class="term">[{"branch":"north",<br>&nbsp; "loans":120, "year":2024},<br> {"branch":"north",<br>&nbsp; "loans":150, "year":2025}]</p></div></div>
+<p>Rien de nouveau ici : args.get du CM6, une boucle avec append, jsonify du CM5.</p>
 </section>

@@ -1,0 +1,6 @@
+<section id="fr-exbfix">
+<p class="eyebrow">3 · RÉPONSE</p>
+<h2>Trois maillons de la chaîne</h2>
+<table><tr><th>Erreur</th><th>Ce que l'on verrait</th><th>Réparation</th></tr><tr><td>methods est absent</td><td>405 Method Not Allowed</td><td>methods=["GET", "POST"]</td></tr><tr><td>name="title" mais get("book")</td><td>un livre vide est ajouté</td><td>request.form.get("title", "")</td></tr><tr><td>pas de clé secrète</td><td>500, et un message sur la clé secrète</td><td>app.secret_key = "…"</td></tr></table>
+<p>Deux d'entre elles affichent une erreur. La deuxième est muette : ce sont les plus longues à trouver.</p>
+</section>

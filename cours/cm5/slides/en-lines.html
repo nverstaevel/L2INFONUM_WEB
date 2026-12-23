@@ -1,0 +1,6 @@
+<section id="en-lines">
+<p class="eyebrow">1 · FLASK</p>
+<h2>Line by line</h2>
+<table><tr><th>Line</th><th>What it does</th></tr><tr><td>app = Flask(__name__)</td><td>creates the application</td></tr><tr><td>@app.route("/")</td><td>links the address / to the function just below</td></tr><tr><td>def home():</td><td>an ordinary Python function; its name is free</td></tr><tr><td>return "Hello, web!"</td><td>the text sent to the browser</td></tr><tr><td>app.run(debug=True)</td><td>starts the server and waits for requests</td></tr></table>
+<p>A line that starts with @ is a <strong>decorator</strong>: it adds something to the function below.</p>
+</section>

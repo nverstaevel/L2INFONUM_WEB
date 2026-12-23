@@ -1,0 +1,6 @@
+<section id="fr-exb">
+<p class="eyebrow">3 · À VOUS · 4 MIN</p>
+<h2>Quelles lignes sont gardées ?</h2>
+<div class="split"><p class="code small">rows = [<br>&nbsp; {"city": "Toulouse", "bikes": "250"},<br>&nbsp; {"city": "Lyon",&nbsp; &nbsp;  "bikes": ""},<br>&nbsp; {"city": "Lille",&nbsp; &nbsp; "bikes": "90"},<br>]<br>kept = []<br>for row in rows:<br>&nbsp; &nbsp; if row["bikes"] == "":<br>&nbsp; &nbsp; &nbsp; &nbsp; continue<br>&nbsp; &nbsp; if int(row["bikes"]) &gt; 100:<br>&nbsp; &nbsp; &nbsp; &nbsp; kept.append(row["city"])<br>print(kept)</p><div class="browser"><p class="bar">Questions</p><div class="fig"><ol><li>Qu'est-ce qui s'affiche ?</li><li>On écrit row["bikes"] &gt; 100, sans int. Que se passe-t-il ?</li></ol></div></div></div>
+<p>Sur papier. Pensez au type d'une valeur lue dans un fichier CSV.</p>
+</section>

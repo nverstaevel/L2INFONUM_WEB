@@ -1,0 +1,7 @@
+<section id="fr-served">
+<p class="eyebrow">2 · JSON</p>
+<h2>Pourquoi un serveur local ?</h2>
+<table><tr><th></th><th>Double-clic sur le fichier</th><th>Avec un serveur</th></tr><tr><td>Adresse</td><td>file:///C:/…/chart.html</td><td>http://localhost:8000/chart.html</td></tr><tr><td>fetch du fichier JSON</td><td>bloqué par le navigateur</td><td>fonctionne</td></tr><tr><td>Résultat</td><td>graphique vide, message rouge</td><td>le graphique</td></tr></table>
+<p class="big">python -m http.server</p>
+<p>Le navigateur vous protège : une page ouverte depuis votre disque ne doit pas lire vos autres fichiers.</p>
+</section>

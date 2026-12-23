@@ -1,6 +1,7 @@
 <section id="en-list">
 <p class="eyebrow">1 · TEMPLATES</p>
-<h2>Showing several lines</h2>
-<p class="code">lines = []<br>for row in DATA:<br>&nbsp; &nbsp; if row["country"] == country:<br>&nbsp; &nbsp; &nbsp; &nbsp; lines.append(f"{row['year']}&nbsp; {row['value']}")<br>results = "\n".join(lines)<br><br>&lt;pre&gt;{{ results }}&lt;/pre&gt;</p>
-<p>In this course: {{ variable }} only, no loop in templates.</p>
+<h2>Show several lines</h2>
+<div class="split"><p class="code small">lines = []<br>for book in BOOKS:<br>&nbsp; &nbsp; if book["branch"] == branch:<br>&nbsp; &nbsp; &nbsp; &nbsp; lines.append(<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; f"{book['title']}&nbsp; {book['year']}")<br>results = "\n".join(lines)<br>return render_template("list.html",<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  results=results)<br><br>&lt;!-- list.html --&gt;<br>&lt;pre&gt;{{ results }}&lt;/pre&gt;</p><div class="browser"><p class="bar">In the browser</p><div class="page" inert><pre style="font-size:28px">Emma  1815
+Dune  1965</pre></div></div></div>
+<p>Python builds one text; the template shows it. pre keeps the line breaks (\n).</p>
 </section>

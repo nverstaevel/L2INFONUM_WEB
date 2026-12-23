@@ -1,0 +1,6 @@
+<section id="en-notfound">
+<p class="eyebrow">1 · API</p>
+<h2>Nothing found: say it properly</h2>
+<div class="split"><p class="code small">if not rows:<br>&nbsp; &nbsp; return jsonify(error="No data"), 404<br>return jsonify(rows)</p><div class="browser"><p class="bar">In the browser: /api/loans?branch=east</p><p class="term">{"error":"No data"}<br><br>status: 404</p></div></div>
+<p>The number 404 is for programs; the text is for people. An empty list [] with the status 200 would mean “all is well”.</p>
+</section>

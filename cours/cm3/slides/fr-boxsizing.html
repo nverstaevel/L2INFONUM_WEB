@@ -1,0 +1,6 @@
+<section id="fr-boxsizing">
+<p class="eyebrow">2 · MODÈLE DE BOÎTE</p>
+<h2>Que width soit la vraie largeur</h2>
+<div class="split"><p class="code small">.a { width: 400px; padding: 40px;<br>&nbsp; &nbsp;  border: 10px solid darkred; }<br><br>.b { width: 400px; padding: 40px;<br>&nbsp; &nbsp;  border: 10px solid navy;<br>&nbsp; &nbsp;  box-sizing: border-box; }</p><div class="browser"><p class="bar">À l'échelle</p><div class="fig"><div style="box-sizing:content-box;width:400px;padding:40px;border:10px solid darkred;font-size:28px;margin-bottom:24px">.a = 500px</div><div style="box-sizing:border-box;width:400px;padding:40px;border:10px solid navy;font-size:28px">.b = 400px</div></div></div></div>
+<p>Avec border-box, le padding et la bordure sont pris dans les 400px, pas ajoutés.</p>
+</section>

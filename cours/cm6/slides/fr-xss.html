@@ -1,0 +1,8 @@
+<section id="fr-xss">
+<p class="eyebrow">3 · SÉCURITÉ</p>
+<h2>Et si un visiteur saisit du code ?</h2>
+<p>Quelqu'un écrit ce commentaire sur votre site :</p>
+<p class="big">&lt;script&gt;alert(1)&lt;/script&gt;</p>
+<table><tr><th>Le gabarit</th><th>Ce qui arrive aux autres visiteurs</th></tr><tr><td>{{ comment }} : normal</td><td>le texte s'affiche, rien ne s'exécute</td></tr><tr><td>échappement désactivé</td><td>le code s'exécute dans <strong>leur</strong> navigateur : il peut lire la page ou la modifier</td></tr></table>
+<p>Cette attaque s'appelle <strong>XSS</strong> (cross-site scripting). Elle fait partie des « injections », numéro 5 du Top 10 des risques web de l'OWASP (2025).</p>
+</section>

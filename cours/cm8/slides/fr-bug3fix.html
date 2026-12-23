@@ -1,0 +1,6 @@
+<section id="fr-bug3fix">
+<p class="eyebrow">2 · RÉPONSE</p>
+<h2>L'adresse, puis la propriété</h2>
+<div class="split"><p class="code small">fetch("/api/data?country=FR")<br>&nbsp; .then(response =&gt; response.json())<br>&nbsp; .then(rows =&gt; {<br>&nbsp; &nbsp; const values = rows.map(r =&gt; r.value);<br>&nbsp; });</p><p class="code small">1. /api/dta: 404 in the Network tab<br><br>2. r.values: undefined in the console</p></div>
+<p>Deux outils, deux erreurs : Réseau montre la première, console.log(values) montre la seconde.</p>
+</section>

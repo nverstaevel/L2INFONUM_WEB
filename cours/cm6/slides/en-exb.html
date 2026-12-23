@@ -1,0 +1,6 @@
+<section id="en-exb">
+<p class="eyebrow">3 · YOUR TURN · 5 MIN</p>
+<h2>This basket stays empty: three mistakes</h2>
+<div class="split"><p class="code small">&lt;form action="/basket" method="post"&gt;<br>&nbsp; &lt;label for="t"&gt;Book&lt;/label&gt;<br>&nbsp; &lt;input id="t" name="title"&gt;<br>&nbsp; &lt;button type="submit"&gt;Add&lt;/button&gt;<br>&lt;/form&gt;</p><p class="code small">app = Flask(__name__)<br><br>@app.route("/basket")<br>def basket():<br>&nbsp; &nbsp; book = request.form.get("book", "")<br>&nbsp; &nbsp; items = session.get("basket", [])<br>&nbsp; &nbsp; session["basket"] = items + [book]<br>&nbsp; &nbsp; ...</p></div>
+<p>In pairs. Follow the journey of the word from the form to the session.</p>
+</section>

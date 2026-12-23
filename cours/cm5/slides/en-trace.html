@@ -1,0 +1,6 @@
+<section id="en-trace">
+<p class="eyebrow">3 · ERRORS</p>
+<h2>Read an error calmly</h2>
+<div class="split"><p class="code small">15&nbsp; @app.route("/hours")<br>16&nbsp; def hours():<br>17&nbsp; &nbsp; &nbsp; day = "Monday"<br>18&nbsp; &nbsp; &nbsp; return "Open on " + dya</p><div class="browser"><p class="bar">In the terminal</p><p class="term">Traceback (most recent call last):<br>&nbsp; … many lines about Flask …<br>&nbsp; File "app.py", line 18, in hours<br>&nbsp; &nbsp; return "Open on " + dya<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; ^^^<br>NameError: name 'dya' is not defined</p></div></div>
+<ol><li>Last line: the kind of error.</li><li>Go up to the first line that names <strong>your</strong> file: here app.py, line 18.</li><li>Correct, save, reload.</li></ol>
+</section>

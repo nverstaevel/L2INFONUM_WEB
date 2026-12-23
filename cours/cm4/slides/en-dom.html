@@ -1,6 +1,6 @@
 <section id="en-dom">
-<p class="eyebrow">1 · JAVASCRIPT</p>
+<p class="eyebrow">2 · JAVASCRIPT</p>
 <h2>Change the page</h2>
-<p class="code">// &lt;h2 id="name"&gt;&lt;/h2&gt;&nbsp; &lt;button id="hello"&gt;Hello&lt;/button&gt;<br>document.getElementById("name").textContent = "City library";<br><br>const button = document.getElementById("hello");<br>button.addEventListener("click", () =&gt; {<br>&nbsp; document.getElementById("name").textContent = "Hello";<br>});</p>
-<p>getElementById finds an element. textContent changes its text.</p>
+<div class="split"><p class="code small">&lt;h2 id="name"&gt;…&lt;/h2&gt;<br>&lt;button id="hello"&gt;Hello&lt;/button&gt;<br><br>const title =<br>&nbsp; document.getElementById("name");<br>const button =<br>&nbsp; document.getElementById("hello");<br><br>title.textContent = "City library";<br><br>button.addEventListener("click", () =&gt; {<br>&nbsp; title.textContent = "Welcome!";<br>});</p><div class="browser"><p class="bar">On loading, then after a click</p><div class="page" inert><h2>City library</h2><button>Hello</button><hr><h2>Welcome!</h2><button>Hello</button></div></div></div>
+<p>getElementById finds an element. textContent changes its text. addEventListener waits for an event.</p>
 </section>

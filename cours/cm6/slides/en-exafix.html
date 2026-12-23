@@ -1,0 +1,6 @@
+<section id="en-exafix">
+<p class="eyebrow">1 · ANSWER</p>
+<h2>The names must match exactly</h2>
+<table><tr><th>Address</th><th>city</th><th>limit</th></tr><tr><td>/search?city=paris&amp;limit=5</td><td>"PARIS"</td><td>5</td></tr><tr><td>/search?limit=two</td><td>""</td><td>10 (two is not a number)</td></tr><tr><td>/search?City=nice</td><td>"" (City is not city)</td><td>10</td></tr></table>
+<p>Again no error message, only an empty result. Print the values when you are in doubt: print(city, limit)</p>
+</section>

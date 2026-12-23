@@ -1,6 +1,6 @@
 <section id="fr-route">
 <p class="eyebrow">2 · ROUTES</p>
-<h2>De l’URL à la fonction</h2>
-<p class="code">@app.route("/about")<br>def about():<br>&nbsp; &nbsp; return "&lt;h1&gt;About&lt;/h1&gt;"<br><br>@app.route("/country/&lt;code&gt;")<br>def country(code):<br>&nbsp; &nbsp; return render_template("country.html",<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  code=code.upper())</p>
-<p>&lt;code&gt; capture une partie de l’adresse.</p>
+<h2>Une adresse, une fonction</h2>
+<div class="split"><p class="code small">@app.route("/")<br>def home():<br>&nbsp; &nbsp; return "Home"<br><br>@app.route("/books")<br>def books():<br>&nbsp; &nbsp; return "All books"</p><div class="browser"><p class="bar">Le navigateur demande…</p><p class="term">/&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Home<br>/books&nbsp; &nbsp;  All books<br>/Books&nbsp; &nbsp;  404 Not Found<br>/books/&nbsp; &nbsp; 404 Not Found</p></div></div>
+<p>Une <strong>route</strong> est une adresse que votre application accepte. L'orthographe doit être exacte : majuscules et barre finale comptent.</p>
 </section>

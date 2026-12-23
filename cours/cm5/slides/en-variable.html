@@ -1,0 +1,6 @@
+<section id="en-variable">
+<p class="eyebrow">2 · ROUTES</p>
+<h2>A part of the address that changes</h2>
+<div class="split"><p class="code small">@app.route("/hello/&lt;name&gt;")<br>def hello(name):<br>&nbsp; &nbsp; return render_template("hello.html",<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;  name=name.title())<br><br># templates/hello.html contains:<br># &lt;h1&gt;Hello {{ name }}&lt;/h1&gt;</p><div class="browser"><p class="bar">In the browser: /hello/ana</p><div class="page" inert><h1>Hello Ana</h1></div></div></div>
+<p>&lt;name&gt; in the route becomes the parameter name of the function. One function answers thousands of addresses.</p>
+</section>

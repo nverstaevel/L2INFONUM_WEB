@@ -1,6 +1,6 @@
 <section id="fr-fetch">
 <p class="eyebrow">2 · FETCH</p>
-<h2>Demander, puis dessiner</h2>
-<p class="code">fetch("/api/data?country=" + encodeURIComponent(code))<br>&nbsp; .then(response =&gt; response.json())<br>&nbsp; .then(rows =&gt; {<br>&nbsp; &nbsp; if (rows.error) { return; }<br>&nbsp; &nbsp; const labels = rows.map(r =&gt; r.year);<br>&nbsp; &nbsp; const values = rows.map(r =&gt; r.value);<br>&nbsp; &nbsp; // chart.destroy(), then new Chart(...)<br>&nbsp; });</p>
-<p>encodeURIComponent protège l’adresse des caractères spéciaux.</p>
+<h2>Interroger sa propre API</h2>
+<div class="split"><p class="code small">const code = "south";<br><br>fetch("/api/loans?branch=" +<br>&nbsp; &nbsp; &nbsp; encodeURIComponent(code))<br>&nbsp; .then(response =&gt; response.json())<br>&nbsp; .then(rows =&gt; {<br>&nbsp; &nbsp; const labels = rows.map(r =&gt; r.year);<br>&nbsp; &nbsp; const values = rows.map(r =&gt; r.loans);<br>&nbsp; &nbsp; console.log(labels, values);<br>&nbsp; });</p><div class="browser"><p class="bar">Dans la console</p><p class="term">[2025] [90]</p></div></div>
+<p>Même fetch qu'au CM4 ; seule l'adresse change : une route au lieu d'un fichier. encodeURIComponent protège les espaces et les accents.</p>
 </section>
