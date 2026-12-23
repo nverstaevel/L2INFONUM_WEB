@@ -220,6 +220,22 @@ def starter_zips():
             z.write(ROOT / "LICENSE-CONTENT", f"{folder}/LICENSE-CONTENT")
 
 
+def lecture_examples():
+    """Examples of the lectures: one ZIP each, and the pages that open directly in the browser."""
+    for folder in sorted((ROOT / "examples").iterdir()):
+        files = [f for f in sorted(folder.rglob("*")) if f.is_file() and "__pycache__" not in f.parts and ".venv" not in f.parts]
+        with zipfile.ZipFile(OUT / "files" / f"examples-{folder.name}.zip", "w", zipfile.ZIP_DEFLATED) as z:
+            for f in files:
+                z.write(f, f"examples-{folder.name}/{f.relative_to(folder).as_posix()}")
+            for name in ("LICENSE", "LICENSE-CONTENT"):
+                z.write(ROOT / name, f"examples-{folder.name}/{name}")
+        for f in files:
+            if f.suffix in (".html", ".css", ".js", ".json") and not (folder / "app.py").exists() or f.name.startswith("menu-"):
+                target = OUT / "examples" / f.relative_to(ROOT / "examples")
+                target.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy(f, target)
+
+
 def download_button(lang, body):
     """Add a download button next to the first link to a starter folder."""
     label = {"en": "Download the starter files (ZIP)", "fr": "Télécharger les fichiers de départ (ZIP)"}[lang]
@@ -237,6 +253,7 @@ def build():
     for deck in (ROOT / "cours").iterdir():
         (OUT / "assets" / f"{deck.name}.css").write_text(deck_css(deck.name), encoding="utf-8")
     starter_zips()
+    lecture_examples()
     shutil.copy(ROOT / "LICENSE", OUT / "LICENSE.txt")
     fonts = ('<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700'
              '&family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap">')

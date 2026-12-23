@@ -25,6 +25,20 @@ title: CM8 · Révisions et débogage
 
 {{slides:cm8:fr}}
 
+<!--examples-->
+## Exemples du cours
+
+<p><a class="download" href="../files/examples-cm8.zip" download>⬇ Télécharger les exemples (ZIP) · examples-cm8.zip</a></p>
+
+À ouvrir directement :
+
+- [chasse aux erreurs 4, avec les erreurs](../examples/cm8/menu-broken.html)
+- [chasse aux erreurs 4, réparée](../examples/cm8/menu-repaired.html)
+
+Dans le ZIP : installez Flask, lancez `python app.py`, puis ouvrez `/broken`, `/repaired`, `/api/best`.
+
+<!--/examples-->
+
 <!--lab-->
 ## Pour vendredi
 

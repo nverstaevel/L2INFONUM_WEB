@@ -25,6 +25,20 @@ title: CM8 · Review and debugging
 
 {{slides:cm8:en}}
 
+<!--examples-->
+## Examples of the lecture
+
+<p><a class="download" href="../files/examples-cm8.zip" download>⬇ Download the examples (ZIP) · examples-cm8.zip</a></p>
+
+Open them directly:
+
+- [bug hunt 4, with the mistakes](../examples/cm8/menu-broken.html)
+- [bug hunt 4, repaired](../examples/cm8/menu-repaired.html)
+
+In the ZIP: install Flask, run `python app.py`, then open `/broken`, `/repaired`, `/api/best`.
+
+<!--/examples-->
+
 <!--lab-->
 ## For Friday
 

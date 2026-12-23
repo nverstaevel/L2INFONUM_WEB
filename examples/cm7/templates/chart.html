@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Loans</title>
+  <style>.box { max-width: 40rem; }</style>
+</head>
+<body>
+  <h1>Loans per year</h1>
+  <label for="branch">Branch</label>
+  <select id="branch">
+    <option value="north">North</option>
+    <option value="south">South</option>
+    <option value="east">East (no data)</option>
+  </select>
+  <button id="show">Show</button>
+  <p id="message"></p>
+  <div class="box"><canvas id="chart" role="img" aria-label="Loans per year"></canvas></div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.6.2/dist/chart.umd.min.js"></script>
+  <script src="/static/chart.js"></script>
+</body>
+</html>

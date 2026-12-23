@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JavaScript does not wait</title>
+</head>
+<body>
+  <h1>Open the console: F12, tab Console</h1>
+  <p>In which order do A, B and C appear?</p>
+  <script>
+    console.log("A: I ask for the file");
+
+    fetch("data/summary.json")
+      .then(response => response.json())
+      .then(summary => {
+        console.log("B: I have the data", summary);
+      });
+
+    console.log("C: I go on");
+  </script>
+</body>
+</html>

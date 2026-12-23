@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hotels</title>
+</head>
+<body>
+  <p><a href="/">Search</a> · <a href="/basket">Basket</a> · <a href="/comment">Comment</a></p>
+  <h1>Find a hotel</h1>
+  <form action="/" method="get">
+    <label for="city">City</label>
+    <input id="city" name="city" value="{{ city }}">
+    <label for="limit">Price (max)</label>
+    <input id="limit" name="limit" type="number" value="{{ limit }}">
+    <button type="submit">Search</button>
+  </form>
+  <p>{{ message }}</p>
+  <pre>{{ results }}</pre>
+</body>
+</html>

@@ -27,6 +27,15 @@ After this lecture you can:
 
 {{slides:cm1:en}}
 
+<!--examples-->
+## Examples of the lecture
+
+<p><a class="download" href="../files/examples-cm1.zip" download>⬇ Download the examples (ZIP) · examples-cm1.zip</a></p>
+
+In the ZIP, run `python filter.py`, `python summary.py`.
+
+<!--/examples-->
+
 <!--lab-->
 ## For Friday
 

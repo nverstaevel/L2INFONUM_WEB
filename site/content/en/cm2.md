@@ -25,6 +25,20 @@ title: CM2 · HTML: structure and meaning
 
 {{slides:cm2:en}}
 
+<!--examples-->
+## Examples of the lecture
+
+<p><a class="download" href="../files/examples-cm2.zip" download>⬇ Download the examples (ZIP) · examples-cm2.zip</a></p>
+
+Open them directly:
+
+- [a site of three pages, with a table and a form](../examples/cm2/index.html)
+- [Lina's shop, before](../examples/cm2/shop-before.html)
+- [Lina's shop, repaired](../examples/cm2/shop-after.html)
+- [a tag that is not closed](../examples/cm2/nesting.html)
+
+<!--/examples-->
+
 <!--lab-->
 ## For Friday
 

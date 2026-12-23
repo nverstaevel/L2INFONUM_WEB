@@ -27,6 +27,15 @@ Après ce cours, vous savez :
 
 {{slides:cm1:fr}}
 
+<!--examples-->
+## Exemples du cours
+
+<p><a class="download" href="../files/examples-cm1.zip" download>⬇ Télécharger les exemples (ZIP) · examples-cm1.zip</a></p>
+
+Dans le ZIP, lancez `python filter.py`, `python summary.py`.
+
+<!--/examples-->
+
 <!--lab-->
 ## Pour vendredi
 

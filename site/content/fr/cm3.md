@@ -25,6 +25,21 @@ title: CM3 · CSS : apparence et mise en page
 
 {{slides:cm3:fr}}
 
+<!--examples-->
+## Exemples du cours
+
+<p><a class="download" href="../files/examples-cm3.zip" download>⬇ Télécharger les exemples (ZIP) · examples-cm3.zip</a></p>
+
+À ouvrir directement :
+
+- [cinéma, page A](../examples/cm3/cinema-a.html)
+- [cinéma, page B](../examples/cm3/cinema-b.html)
+- [quelle règle gagne ?](../examples/cm3/selectors.html)
+- [les boîtes](../examples/cm3/boxes.html)
+- [Flexbox et écrans de téléphone](../examples/cm3/flexbox.html)
+
+<!--/examples-->
+
 <!--lab-->
 ## Pour vendredi
 

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Basket</title>
+</head>
+<body>
+  <p><a href="/">Search</a> · <a href="/basket">Basket</a> · <a href="/comment">Comment</a></p>
+  <h1>Basket</h1>
+  <form action="/basket" method="post">
+    <label for="item">Book</label>
+    <input id="item" name="item">
+    <button type="submit">Add</button>
+  </form>
+  <p>Your basket: {{ text }}</p>
+</body>
+</html>

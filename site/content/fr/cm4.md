@@ -25,6 +25,22 @@ title: CM4 · JavaScript et Chart.js
 
 {{slides:cm4:fr}}
 
+<!--examples-->
+## Exemples du cours
+
+<p><a class="download" href="../files/examples-cm4.zip" download>⬇ Télécharger les exemples (ZIP) · examples-cm4.zip</a></p>
+
+À ouvrir directement :
+
+- [dans la console](../examples/cm4/console.html)
+- [modifier la page](../examples/cm4/page.html)
+- [JavaScript n'attend pas](../examples/cm4/wait.html)
+- [les deux graphiques](../examples/cm4/charts.html)
+
+Sur votre ordinateur, lancez d'abord `python -m http.server` dans le dossier.
+
+<!--/examples-->
+
 <!--lab-->
 ## Pour vendredi
 

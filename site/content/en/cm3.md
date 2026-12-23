@@ -25,6 +25,21 @@ title: CM3 · CSS: look and layout
 
 {{slides:cm3:en}}
 
+<!--examples-->
+## Examples of the lecture
+
+<p><a class="download" href="../files/examples-cm3.zip" download>⬇ Download the examples (ZIP) · examples-cm3.zip</a></p>
+
+Open them directly:
+
+- [cinema, page A](../examples/cm3/cinema-a.html)
+- [cinema, page B](../examples/cm3/cinema-b.html)
+- [which rule wins?](../examples/cm3/selectors.html)
+- [boxes](../examples/cm3/boxes.html)
+- [Flexbox and phone screens](../examples/cm3/flexbox.html)
+
+<!--/examples-->
+
 <!--lab-->
 ## For Friday
 

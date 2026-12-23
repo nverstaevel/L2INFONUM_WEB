@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flexbox</title>
+  <style>
+    ul {
+      display: flex;           /* on the parent: its children (li) move */
+      gap: 1rem;
+      list-style: none;
+      padding: 0.5rem;
+      border: 2px dashed gray;
+    }
+    li { background: #14213d; color: white; padding: 0.5rem 1rem; }
+    .center  { justify-content: center; }
+    .between { justify-content: space-between; }
+
+    .films { display: flex; gap: 2rem; }
+    .films div { border: 3px solid #14213d; padding: 1rem; }
+
+    @media (max-width: 700px) {
+      .films { flex-direction: column; }
+    }
+    @media (max-width: 600px) {
+      ul { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <h1>Flexbox</h1>
+  <p>Narrow the window below 600px: the rows become columns.</p>
+  <h2>flex-start</h2>
+  <ul class="start"><li>Home</li><li>Hours</li><li>Events</li></ul>
+  <h2>center</h2>
+  <ul class="center"><li>Home</li><li>Hours</li><li>Events</li></ul>
+  <h2>space-between</h2>
+  <ul class="between"><li>Home</li><li>Hours</li><li>Events</li></ul>
+  <h2>Exercise: three films</h2>
+  <div class="films"><div>Film 1</div><div>Film 2</div><div>Film 3</div></div>
+</body>
+</html>

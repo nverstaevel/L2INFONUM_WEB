@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>City library</title>
+</head>
+<body>
+  <header>
+    <h1>City library</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="hours.html">Hours</a></li>
+        <li><a href="events.html">Events</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="welcome">
+      <h2>Welcome</h2>
+      <p>Open <strong>every day</strong>. See <a href="hours.html">our hours</a>.</p>
+      <ul>
+        <li>Novels</li>
+        <li>Comics</li>
+      </ul>
+      <h3>How to borrow a book</h3>
+      <ol>
+        <li>Choose a book</li>
+        <li>Show your card</li>
+      </ol>
+      <!-- This file does not exist, on purpose: the alt text is shown -->
+      <img src="images/map.png" alt="Map: library next to the station">
+    </section>
+    <section id="loans">
+      <h2>Loans</h2>
+      <table>
+        <caption>Loans per month</caption>
+        <thead>
+          <tr><th scope="col">Month</th><th scope="col">Loans</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>January</td><td>120</td></tr>
+          <tr><td>February</td><td>95</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section id="search">
+      <h2>Search</h2>
+      <!-- Click on Search, then read the address: ?genre=...&max=... -->
+      <form action="index.html" method="get">
+        <label for="genre">Genre</label>
+        <select id="genre" name="genre">
+          <option value="novel">Novels</option>
+          <option value="comic">Comics</option>
+        </select>
+        <label for="max">Pages (max)</label>
+        <input id="max" name="max" type="number" required>
+        <button type="submit">Search</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>City library. Invented example.</p>
+  </footer>
+</body>
+</html>

@@ -25,6 +25,15 @@ title: CM6 · Flask 2 : paramètres, formulaires, sessions
 
 {{slides:cm6:fr}}
 
+<!--examples-->
+## Exemples du cours
+
+<p><a class="download" href="../files/examples-cm6.zip" download>⬇ Télécharger les exemples (ZIP) · examples-cm6.zip</a></p>
+
+Dans le ZIP : installez Flask, lancez `python app.py`, puis ouvrez `/`, `/basket`, `/comment`.
+
+<!--/examples-->
+
 <!--lab-->
 ## Pour vendredi
 

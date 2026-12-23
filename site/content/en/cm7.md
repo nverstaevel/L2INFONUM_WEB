@@ -25,6 +25,15 @@ title: CM7 · Flask 3: the back-end as a JSON API
 
 {{slides:cm7:en}}
 
+<!--examples-->
+## Examples of the lecture
+
+<p><a class="download" href="../files/examples-cm7.zip" download>⬇ Download the examples (ZIP) · examples-cm7.zip</a></p>
+
+In the ZIP: install Flask, run `python app.py`, then open `/`, `/api/loans?branch=south`, `/api/loans?branch=east`.
+
+<!--/examples-->
+
 <!--lab-->
 ## For Friday
 

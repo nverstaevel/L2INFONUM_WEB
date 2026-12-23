@@ -25,6 +25,15 @@ title: CM5 · Flask 1 : routes et réponses
 
 {{slides:cm5:fr}}
 
+<!--examples-->
+## Exemples du cours
+
+<p><a class="download" href="../files/examples-cm5.zip" download>⬇ Télécharger les exemples (ZIP) · examples-cm5.zip</a></p>
+
+Dans le ZIP : installez Flask, lancez `python app.py`, puis ouvrez `/hello/ana`, `/branch`, `/room/12`, `/api/info`, `/hours`.
+
+<!--/examples-->
+
 <!--lab-->
 ## Pour vendredi
 

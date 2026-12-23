@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Change the page</title>
+</head>
+<body>
+  <h2 id="name">…</h2>
+  <button id="hello">Hello</button>
+  <script>
+    const title = document.getElementById("name");
+    const button = document.getElementById("hello");
+
+    title.textContent = "City library";
+
+    button.addEventListener("click", () => {
+      title.textContent = "Welcome!";
+    });
+  </script>
+</body>
+</html>

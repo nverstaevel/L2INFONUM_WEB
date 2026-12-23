@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comment</title>
+</head>
+<body>
+  <p><a href="/">Search</a> · <a href="/basket">Basket</a> · <a href="/comment">Comment</a></p>
+  <h1>Leave a comment</h1>
+  <form action="/comment" method="get">
+    <label for="comment">Comment</label>
+    <input id="comment" name="comment">
+    <button type="submit">Send</button>
+  </form>
+  <p>{{ comment }}</p>
+</body>
+</html>

@@ -25,6 +25,15 @@ title: CM5 · Flask 1: routes and responses
 
 {{slides:cm5:en}}
 
+<!--examples-->
+## Examples of the lecture
+
+<p><a class="download" href="../files/examples-cm5.zip" download>⬇ Download the examples (ZIP) · examples-cm5.zip</a></p>
+
+In the ZIP: install Flask, run `python app.py`, then open `/hello/ana`, `/branch`, `/room/12`, `/api/info`, `/hours`.
+
+<!--/examples-->
+
 <!--lab-->
 ## For Friday
 

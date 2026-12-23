@@ -25,6 +25,20 @@ title: CM2 · HTML : structure et sens
 
 {{slides:cm2:fr}}
 
+<!--examples-->
+## Exemples du cours
+
+<p><a class="download" href="../files/examples-cm2.zip" download>⬇ Télécharger les exemples (ZIP) · examples-cm2.zip</a></p>
+
+À ouvrir directement :
+
+- [un site de trois pages, avec un tableau et un formulaire](../examples/cm2/index.html)
+- [la boutique de Lina, avant](../examples/cm2/shop-before.html)
+- [la boutique de Lina, réparée](../examples/cm2/shop-after.html)
+- [une balise mal fermée](../examples/cm2/nesting.html)
+
+<!--/examples-->
+
 <!--lab-->
 ## Pour vendredi
 
