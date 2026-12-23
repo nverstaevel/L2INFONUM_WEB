@@ -15,7 +15,7 @@ Run your first application with Flask, a Python package that answers web request
 | 3 | Return JSON | 25 min |
 | 4 | A template | 45 min |
 | 5 | A value in the address | 35 min |
-| 6 | Status codes | 10 min |
+| 6 | Status codes (optional) | 10 min |
 
 ## Notions used in this lab
 
@@ -185,7 +185,7 @@ def book(title):
 
 Why a template and not `return code`? `{{ }}` shows what the visitor typed as plain text, so nobody can slip code into your page.
 
-## Step 6 · Status codes (10 min)
+## Step 6 · Status codes (optional) (10 min)
 
 <p class="refs" markdown="1">**Notion:** [HTTP: requests, responses, status codes](notion-http.html), [Developer tools](notion-devtools.html)</p>
 
@@ -193,7 +193,7 @@ Every answer has a number: 200 success, 404 not found, 405 method not allowed, 5
 
 **Your turn.** Open the **Network** tab (`F12`). Reload `/about`, then visit `/nothing`. Which code do you read each time?
 
-**Check.** You read 200, then 404. `check.py` shows six `[OK]`.
+**Check.** You read 200, then 404. This step is optional: if you are late, skip it. It is not checked by `check.py`.
 
 ## When something fails
 

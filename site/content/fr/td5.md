@@ -15,7 +15,7 @@ Faire tourner votre première application avec Flask, un paquet Python qui répo
 | 3 | Renvoyer du JSON | 25 min |
 | 4 | Un gabarit | 45 min |
 | 5 | Une valeur dans l'adresse | 35 min |
-| 6 | Codes d'état | 10 min |
+| 6 | Codes d'état (facultatif) | 10 min |
 
 ## Notions mobilisées dans ce TD
 
@@ -185,7 +185,7 @@ def book(title):
 
 Pourquoi un gabarit et pas `return code` ? `{{ }}` affiche ce qu'a saisi le visiteur comme du simple texte : personne ne peut glisser de code dans votre page.
 
-## Étape 6 · Codes d'état (10 min)
+## Étape 6 · Codes d'état (facultatif) (10 min)
 
 <p class="refs" markdown="1">**Notion :** [HTTP : requêtes, réponses, codes d'état](notion-http.html), [Outils de développement](notion-devtools.html)</p>
 
@@ -193,7 +193,7 @@ Toute réponse a un numéro : 200 succès, 404 introuvable, 405 méthode non aut
 
 **À vous.** Ouvrez l'onglet **Réseau** (`F12`). Rechargez `/about`, puis visitez `/nothing`. Quel code lisez-vous à chaque fois ?
 
-**Vérification.** Vous lisez 200, puis 404. `check.py` affiche six `[OK]`.
+**Vérification.** Vous lisez 200, puis 404. Cette étape est facultative : si vous êtes en retard, passez-la. `check.py` ne la vérifie pas.
 
 ## Quand ça ne marche pas
 
