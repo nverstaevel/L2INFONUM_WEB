@@ -77,6 +77,18 @@ Leave this terminal open. In the browser, go to `http://localhost:8000/chart.htm
 
 The **console** is a place to type JavaScript: press `F12`, tab **Console**. Type each block, press Enter, and **guess the result before**.
 
+Python you already know, and its JavaScript equivalent:
+
+| Python | JavaScript |
+|---|---|
+| `x = 5` | `let x = 5;` (or `const x = 5;`) |
+| `print(x)` | `console.log(x);` |
+| `[1, 2, 3]` (list) | `[1, 2, 3]` (array) |
+| `{"a": 1}` (dict), `d["a"]` | `{ a: 1 }` (object), `d.a` |
+| `[f(x) for x in items]` | `items.map(x => f(x))` |
+| `len(items)` | `items.length` |
+| `# comment` | `// comment` |
+
 ### 2A · Variables
 
 ```javascript

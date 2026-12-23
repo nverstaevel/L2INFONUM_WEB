@@ -77,6 +77,18 @@ Laissez ce terminal ouvert. Dans le navigateur, allez sur `http://localhost:8000
 
 La **console** permet de taper du JavaScript : `F12`, onglet **Console**. Tapez chaque bloc, validez, et **devinez le résultat avant**.
 
+Du Python que vous connaissez, et son équivalent en JavaScript :
+
+| Python | JavaScript |
+|---|---|
+| `x = 5` | `let x = 5;` (ou `const x = 5;`) |
+| `print(x)` | `console.log(x);` |
+| `[1, 2, 3]` (liste) | `[1, 2, 3]` (tableau) |
+| `{"a": 1}` (dict), `d["a"]` | `{ a: 1 }` (objet), `d.a` |
+| `[f(x) for x in items]` | `items.map(x => f(x))` |
+| `len(items)` | `items.length` |
+| `# commentaire` | `// commentaire` |
+
 ### 2A · Variables
 
 ```javascript
