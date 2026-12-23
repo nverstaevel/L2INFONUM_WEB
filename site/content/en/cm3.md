@@ -34,7 +34,8 @@ Open them directly:
 
 - [cinema, page A](../examples/cm3/cinema-a.html)
 - [cinema, page B](../examples/cm3/cinema-b.html)
-- [which rule wins?](../examples/cm3/selectors.html)
+- [who is targeted?](../examples/cm3/selectors.html)
+- [which rule wins?](../examples/cm3/specificity.html)
 - [boxes](../examples/cm3/boxes.html)
 - [Flexbox and phone screens](../examples/cm3/flexbox.html)
 

@@ -34,7 +34,8 @@ title: CM3 · CSS : apparence et mise en page
 
 - [cinéma, page A](../examples/cm3/cinema-a.html)
 - [cinéma, page B](../examples/cm3/cinema-b.html)
-- [quelle règle gagne ?](../examples/cm3/selectors.html)
+- [qui est visé ?](../examples/cm3/selectors.html)
+- [quelle règle gagne ?](../examples/cm3/specificity.html)
 - [les boîtes](../examples/cm3/boxes.html)
 - [Flexbox et écrans de téléphone](../examples/cm3/flexbox.html)
 

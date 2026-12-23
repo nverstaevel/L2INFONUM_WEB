@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Specificity</title>
+  <style>
+    /* Inspect an element (right-click) to see which rules win */
+    p      { color: gray; }
+    .promo { color: green; }
+    #price { color: darkred; }
+    p      { color: blue; }     /* same weight as the first p: the last one wins */
+
+    li      { color: gray; }
+    nav li  { color: navy; }
+    .active { color: orange; }
+    li      { color: green; }
+  </style>
+</head>
+<body>
+  <h1>When two rules disagree</h1>
+  <div class="demo">
+    <p>Ticket</p>
+    <p class="promo">Student ticket</p>
+    <p class="promo" id="price">5 euros</p>
+  </div>
+
+  <h2>Which colour is each line?</h2>
+  <nav><ul>
+    <li>Home</li>
+    <li class="active">Books</li>
+  </ul></nav>
+  <ul><li>Novel</li></ul>
+</body>
+</html>
