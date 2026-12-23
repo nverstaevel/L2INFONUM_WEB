@@ -4,7 +4,7 @@ title: TD3 · Mise en forme et mise en page adaptative
 
 ## Objectif
 
-Mettre en forme la page du TD2 pour qu'elle soit confortable sur téléphone et sur ordinateur.
+Mettre en forme les trois pages du TD2 avec **une seule** feuille de style, pour qu'elles soient confortables sur téléphone et sur ordinateur.
 
 **Vous avez réussi si** : `python check.py` affiche douze `[OK]` et, à la largeur d'un téléphone, rien ne dépasse.
 
@@ -33,7 +33,7 @@ Ouvrez-les quand vous en avez besoin : chacune est une page courte. Les liens so
 ## Avant la séance
 
 - [ ] J'ai relu le [CM3](cm3.html).
-- [ ] Ma page du TD2 est valide. Sinon, je demande une page de départ à l'enseignant.
+- [ ] Mes trois pages du TD2 sont finies. Sinon, je demande les pages de départ à l'enseignant.
 
 ## Comment travailler
 
@@ -63,9 +63,9 @@ th, td { }        /* th and td together */
 
 <p class="refs" markdown="1">**Notion :** [Règles et sélecteurs CSS](notion-css-rules.html) · **Recette :** [Page et tableaux lisibles](recipe-clean-style.html)</p>
 
-1. Copiez `index.html` et le dossier `images` de `td2` dans `td3`.
-2. Ouvrez le dossier `td3` dans VS Code et la page dans le navigateur.
-3. Dans `index.html`, à l'intérieur de `<head>`, ajoutez :
+1. Copiez `index.html`, `sources.html`, `compare.html` et le dossier `images` de `td2` dans `td3`.
+2. Ouvrez le dossier `td3` dans VS Code et `index.html` dans le navigateur.
+3. Dans **chacune des trois pages**, à l'intérieur de `<head>`, ajoutez (une seule feuille de style habillera tout le site) :
 
 ```html
 <link rel="stylesheet" href="style.css">

@@ -1,7 +1,7 @@
 title: Labs
 ---
 - [TD1 · Python and open data](td1.html)
-- [TD2 · HTML page and form](td2.html)
+- [TD2 · HTML pages, menu and form](td2.html)
 - [TD3 · Responsive CSS](td3.html)
 - [TD4 · Data visualisation](td4.html)
 - [TD5 · Routes and responses](td5.html)

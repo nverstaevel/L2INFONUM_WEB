@@ -1,12 +1,12 @@
-title: TD2 · A static page presenting a dataset
+title: TD2 · A small website presenting a dataset
 ---
 **Friday 15 January 2027 · 3 hours.** Starter files: folder [`td2`](https://github.com/nverstaevel/L2INFONUM_WEB/tree/main/td2).
 
 ## Goal
 
-Write a web page that presents your Eurostat data, with a form. **Keep this page:** TD3 makes it beautiful.
+Write a small website of three pages that presents your Eurostat data, with a menu to move between the pages. **Keep these pages:** TD3 makes them beautiful.
 
-**You have succeeded if**: `python check.py` shows fourteen `[OK]` and the validator reports no error.
+**You have succeeded if**: `python check.py` shows sixteen `[OK]` and the validator reports no error.
 
 | Step | You do | Time |
 |---|---|---|
@@ -15,7 +15,9 @@ Write a web page that presents your Eurostat data, with a form. **Keep this page
 | 3 | Add text, link and image | 25 min |
 | 4 | Make a table | 30 min |
 | 5 | Make a form | 30 min |
-| 6 | Footer and validation | 25 min |
+| 6 | Footer | 5 min |
+| 7 | Write the other two pages | 30 min |
+| 8 | Validate | 10 min |
 
 ## Notions used in this lab
 
@@ -46,6 +48,16 @@ python check.py
 ```
 
 On macOS or Linux, outside a virtual environment, type `python3`. `[OK]` means the part works, `[  ]` means not yet. The checker does not replace looking at your page in the browser.
+
+## Your website
+
+| Page | What it contains | Steps |
+|---|---|---|
+| `index.html` | the home page: text, image, table, form | 2 to 6 |
+| `sources.html` | where the data comes from | 7A |
+| `compare.html` | the figures of a second country | 7B |
+
+The three files are already in the folder. The same **menu**, at the top of each page, links them.
 
 ## Five-minute reminder
 
@@ -94,22 +106,22 @@ From now on: edit in VS Code, **save**, then **reload** the browser (`F5`).
 
 <p class="refs" markdown="1">**Notion:** [Lists, links, images, accessibility](notion-html-links-images.html) · **Recipe:** [A complete HTML page](recipe-page-skeleton.html)</p>
 
-`nav` holds the menu. `ul` is a list and `li` one item. A link to `#books` jumps to the element with `id="books"` in the same page.
+`nav` holds the menu. `ul` is a list and `li` one item. To link to another page of your site, write its **file name** in `href`: the files are in the same folder.
 
 **Example** (another subject: adapt it, do not copy it as it is).
 
 ```html
 <nav>
   <ul>
-    <li><a href="#books">Books</a></li>
-    <li><a href="#hours">Opening hours</a></li>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="hours.html">Opening hours</a></li>
   </ul>
 </nav>
 ```
 
-**Your turn.** **Inside** your `header`, add three links to `#about`, `#figures` and `#search`.
+**Your turn.** **Inside** your `header`, write a menu with three links: `index.html` (Home), `sources.html` (Sources) and `compare.html` (Compare).
 
-**Check.** `2A`, `2B`, `2C` are `[OK]`. The links jump to the three sections of the file, which are still empty.
+**Check.** `2A`, `2B`, `2C` are `[OK]`. Click `Sources`: the page is empty and has no menu yet. Come back with the **Back** button of the browser. You fill this page in step 7.
 
 ## Step 3 · Text, link and image (25 min)
 
@@ -253,25 +265,56 @@ A **form** collects what the visitor types. `name` is the name under which the v
 
 </details>
 
-## Step 6 · Footer and validation (25 min)
+## Step 6 · Footer (5 min)
 
 ### 6A · Footer
 
 **Your turn.** Add a `footer` with a paragraph naming the source (Eurostat, tin00028).
 
-### 6B · Validate
+**Check.** `6A` is `[OK]`. Your home page is finished.
+
+## Step 7 · Write the other two pages (30 min)
+
+<p class="refs" markdown="1">**Notion:** [Lists, links, images, accessibility](notion-html-links-images.html), [Tables](notion-html-tables.html) · **Recipe:** [A complete HTML page](recipe-page-skeleton.html)</p>
+
+On a website, the title, the menu and the footer are **the same on every page**: visitors always find their way. Here you copy them by hand.
+
+### 7A · The page Sources
+
+**Your turn.** Open `sources.html`.
+
+1. Copy the whole `header` of `index.html` (from `<header>` to `</header>`) to the first `TODO 7A`.
+2. In `main`, write an `h2` and a list (`ul`) of three items: the producer, the code of the dataset, the unit.
+3. Under the list, add a link to the dataset, as in 3B.
+4. Copy the `footer` of `index.html` to the last `TODO 7A`.
+
+**Check.** `7A` is `[OK]`. From `Sources`, the menu takes you back to `Home`.
+
+### 7B · The page Compare
+
+**Your turn.** Open `compare.html`. Copy the same `header` and `footer`. In `main`, write an `h2`, a **table** with at least three years for **another country** of your CSV file (same structure as in step 4), and one sentence that compares the two countries.
+
+**Check.** Sixteen `[OK]`. Visit the three pages with the menu only, without the **Back** button.
+
+<details markdown="1"><summary>Stuck?</summary>
+
+The browser says that the file is not found: compare the name in `href` with the name of the file, letter by letter, in lower case. You are stuck on a page without a menu: its `header` is missing.
+
+</details>
+
+## Step 8 · Validate (10 min)
 
 <p class="refs" markdown="1">**Notion:** [Page structure, semantic tags, validation](notion-html-structure.html)</p>
 
-A **validator** looks for mistakes in your HTML. Open the [W3C validator](https://validator.w3.org/#validate_by_input), paste your whole file, click **Check**. Fix the **first** error, check again.
+A **validator** looks for mistakes in your HTML. Open the [W3C validator](https://validator.w3.org/#validate_by_input), paste your whole file, click **Check**. Fix the **first** error, check again. Start with `index.html`, then do the two other pages.
 
-**Check.** Fourteen `[OK]` and no error in the validator.
+**Check.** No error in the validator, for each of the three pages.
 
 ## If you finish early (optional)
 
-1. Add a second table for another country.
+1. In the page `index.html`, add a link to a **section** of the same page: `<a href="#figures">` jumps to the element with `id="figures"`.
 2. Add radio buttons and a checkbox to the form.
-3. Add a second page and link the two.
+3. Add a fourth page (for example `glossary.html`) and put it in the menu of every page.
 4. In the section `about`, add a list (`ul` and `li`): producer, unit, how often the data is published.
 
 ### Add your own picture (optional)

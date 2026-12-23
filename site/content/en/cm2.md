@@ -28,7 +28,7 @@ title: CM2 · HTML: structure and meaning
 <!--lab-->
 ## For Friday
 
-TD2: your page about the dataset, with a table and a form.
+TD2: a small website of three pages about the dataset, with a menu, tables and a form.
 
 - Notions: [HTML elements and attributes](notion-html-elements.html), [Page structure, semantic tags, validation](notion-html-structure.html), [Lists, links, images, accessibility](notion-html-links-images.html), [Tables](notion-html-tables.html), [Forms](notion-html-forms.html)
 - Recipes: [A complete HTML page](recipe-page-skeleton.html), [A table and a form](recipe-table-form.html)

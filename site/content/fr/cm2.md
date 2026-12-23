@@ -28,7 +28,7 @@ title: CM2 · HTML : structure et sens
 <!--lab-->
 ## Pour vendredi
 
-TD2 : votre page sur le jeu de données, avec un tableau et un formulaire.
+TD2 : un petit site de trois pages sur le jeu de données, avec un menu, des tableaux et un formulaire.
 
 - Notions : [Éléments et attributs HTML](notion-html-elements.html), [Structure, balises sémantiques, validation](notion-html-structure.html), [Listes, liens, images, accessibilité](notion-html-links-images.html), [Tableaux](notion-html-tables.html), [Formulaires](notion-html-forms.html)
 - Recettes : [Une page HTML complète](recipe-page-skeleton.html), [Un tableau et un formulaire](recipe-table-form.html)

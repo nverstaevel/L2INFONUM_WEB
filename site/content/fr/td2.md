@@ -1,12 +1,12 @@
-title: TD2 · Une page statique présentant un jeu de données
+title: TD2 · Un petit site présentant un jeu de données
 ---
 **Vendredi 15 janvier 2027 · 3 heures.** Fichiers de départ : dossier [`td2`](https://github.com/nverstaevel/L2INFONUM_WEB/tree/main/td2).
 
 ## Objectif
 
-Écrire une page web qui présente vos données Eurostat, avec un formulaire. **Gardez cette page :** le TD3 l'embellit.
+Écrire un petit site de trois pages qui présente vos données Eurostat, avec un menu pour passer d'une page à l'autre. **Gardez ces pages :** le TD3 les embellit.
 
-**Vous avez réussi si** : `python check.py` affiche quatorze `[OK]` et le validateur ne signale aucune erreur.
+**Vous avez réussi si** : `python check.py` affiche seize `[OK]` et le validateur ne signale aucune erreur.
 
 | Étape | Vous faites | Durée |
 |---|---|---|
@@ -15,7 +15,9 @@ title: TD2 · Une page statique présentant un jeu de données
 | 3 | Ajouter texte, lien et image | 25 min |
 | 4 | Faire un tableau | 30 min |
 | 5 | Faire un formulaire | 30 min |
-| 6 | Pied de page et validation | 25 min |
+| 6 | Pied de page | 5 min |
+| 7 | Écrire les deux autres pages | 30 min |
+| 8 | Valider | 10 min |
 
 ## Notions mobilisées dans ce TD
 
@@ -46,6 +48,16 @@ python check.py
 ```
 
 Sur macOS ou Linux, hors environnement virtuel, tapez `python3`. `[OK]` : la partie fonctionne ; `[  ]` : pas encore. Le vérificateur ne remplace pas un coup d'œil à votre page dans le navigateur.
+
+## Votre site
+
+| Page | Contenu | Étapes |
+|---|---|---|
+| `index.html` | la page d'accueil : texte, image, tableau, formulaire | 2 à 6 |
+| `sources.html` | l'origine des données | 7A |
+| `compare.html` | les chiffres d'un second pays | 7B |
+
+Les trois fichiers sont déjà dans le dossier. Le même **menu**, en haut de chaque page, les relie.
 
 ## Rappel de cinq minutes
 
@@ -94,22 +106,22 @@ Ensuite : modifiez dans VS Code, **enregistrez**, puis **rechargez** le navigate
 
 <p class="refs" markdown="1">**Notion :** [Listes, liens, images, accessibilité](notion-html-links-images.html) · **Recette :** [Une page HTML complète](recipe-page-skeleton.html)</p>
 
-`nav` contient le menu. `ul` est une liste et `li` un élément de liste. Un lien vers `#books` saute à l'élément qui porte `id="books"` dans la même page.
+`nav` contient le menu. `ul` est une liste et `li` un élément de liste. Pour un lien vers une autre page de votre site, écrivez son **nom de fichier** dans `href` : les fichiers sont dans le même dossier.
 
 **Exemple** (sur un autre sujet : adaptez-le, ne le recopiez pas tel quel).
 
 ```html
 <nav>
   <ul>
-    <li><a href="#books">Books</a></li>
-    <li><a href="#hours">Opening hours</a></li>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="hours.html">Opening hours</a></li>
   </ul>
 </nav>
 ```
 
-**À vous.** **Dans** votre `header`, ajoutez trois liens vers `#about`, `#figures` et `#search`.
+**À vous.** **Dans** votre `header`, écrivez un menu de trois liens : `index.html` (Home), `sources.html` (Sources) et `compare.html` (Compare).
 
-**Vérification.** `2A`, `2B`, `2C` sont `[OK]`. Les liens mènent aux trois sections du fichier, encore vides.
+**Vérification.** `2A`, `2B`, `2C` sont `[OK]`. Cliquez sur `Sources` : la page est vide et n'a pas encore de menu. Revenez avec le bouton **Précédent** du navigateur. Vous remplirez cette page à l'étape 7.
 
 ## Étape 3 · Texte, lien et image (25 min)
 
@@ -253,25 +265,56 @@ Un **formulaire** recueille ce que saisit le visiteur. `name` est le nom sous le
 
 </details>
 
-## Étape 6 · Pied de page et validation (25 min)
+## Étape 6 · Pied de page (5 min)
 
 ### 6A · Pied de page
 
 **À vous.** Ajoutez un `footer` avec un paragraphe citant la source (Eurostat, tin00028).
 
-### 6B · Valider
+**Vérification.** `6A` est `[OK]`. Votre page d'accueil est terminée.
+
+## Étape 7 · Écrire les deux autres pages (30 min)
+
+<p class="refs" markdown="1">**Notion :** [Listes, liens, images, accessibilité](notion-html-links-images.html), [Tableaux](notion-html-tables.html) · **Recette :** [Une page HTML complète](recipe-page-skeleton.html)</p>
+
+Sur un site, le titre, le menu et le pied de page sont **les mêmes sur toutes les pages** : le visiteur s'y retrouve toujours. Ici, vous les copiez à la main.
+
+### 7A · La page Sources
+
+**À vous.** Ouvrez `sources.html`.
+
+1. Copiez tout le `header` de `index.html` (de `<header>` à `</header>`) à l'emplacement du premier `TODO 7A`.
+2. Dans `main`, écrivez un `h2` et une liste (`ul`) de trois éléments : le producteur, le code du jeu de données, l'unité.
+3. Sous la liste, ajoutez un lien vers le jeu de données, comme en 3B.
+4. Copiez le `footer` de `index.html` à l'emplacement du dernier `TODO 7A`.
+
+**Vérification.** `7A` est `[OK]`. Depuis `Sources`, le menu vous ramène à `Home`.
+
+### 7B · La page Compare
+
+**À vous.** Ouvrez `compare.html`. Copiez le même `header` et le même `footer`. Dans `main`, écrivez un `h2`, un **tableau** d'au moins trois années pour **un autre pays** de votre fichier CSV (même structure qu'à l'étape 4), et une phrase qui compare les deux pays.
+
+**Vérification.** Seize `[OK]`. Parcourez les trois pages avec le menu seulement, sans le bouton **Précédent**.
+
+<details markdown="1"><summary>Bloqué ?</summary>
+
+Le navigateur indique que le fichier est introuvable : comparez le nom dans `href` et celui du fichier, lettre par lettre, en minuscules. Vous êtes bloqué sur une page sans menu : son `header` manque.
+
+</details>
+
+## Étape 8 · Valider (10 min)
 
 <p class="refs" markdown="1">**Notion :** [Structure, balises sémantiques, validation](notion-html-structure.html)</p>
 
-Un **validateur** cherche les erreurs dans votre HTML. Ouvrez le [validateur du W3C](https://validator.w3.org/#validate_by_input), collez tout votre fichier, cliquez sur **Check**. Corrigez la **première** erreur, relancez.
+Un **validateur** cherche les erreurs dans votre HTML. Ouvrez le [validateur du W3C](https://validator.w3.org/#validate_by_input), collez tout votre fichier, cliquez sur **Check**. Corrigez la **première** erreur, relancez. Commencez par `index.html`, puis passez aux deux autres pages.
 
-**Vérification.** Quatorze `[OK]` et aucune erreur dans le validateur.
+**Vérification.** Aucune erreur dans le validateur, pour chacune des trois pages.
 
 ## Si vous avez fini (facultatif)
 
-1. Ajoutez un second tableau pour un autre pays.
+1. Dans `index.html`, ajoutez un lien vers une **section** de la même page : `<a href="#figures">` saute à l'élément qui porte `id="figures"`.
 2. Ajoutez des boutons radio et une case à cocher au formulaire.
-3. Ajoutez une seconde page et liez les deux.
+3. Ajoutez une quatrième page (par exemple `glossary.html`) et placez-la dans le menu de toutes les pages.
 4. Dans la section `about`, ajoutez une liste (`ul` et `li`) : producteur, unité, fréquence de publication.
 
 ### Ajouter votre propre image (facultatif)

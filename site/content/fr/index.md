@@ -14,7 +14,7 @@ Cochez une séance une fois terminée. Les coches restent dans votre navigateur.
 | Fait | Sem. | Cours (mardi, 9h30–11h00) | TD (vendredi, 9h30–12h30) |
 |---|---|---|---|
 | [ ] | 1 | 5 janv. · [CM1 Web, données ouvertes, fichiers Python](cm1.html) | 8 janv. · [TD1 Python et données ouvertes](td1.html) |
-| [ ] | 2 | 12 janv. · [CM2 HTML](cm2.html) | 15 janv. · [TD2 Page HTML et formulaire](td2.html) |
+| [ ] | 2 | 12 janv. · [CM2 HTML](cm2.html) | 15 janv. · [TD2 Pages HTML, menu et formulaire](td2.html) |
 | [ ] | 3 | 19 janv. · [CM3 CSS](cm3.html) | 22 janv. · [TD3 CSS responsive](td3.html) |
 | [ ] | 4 | 26 janv. · [CM4 JavaScript et Chart.js](cm4.html) | 29 janv. · [TD4 Visualisation de données](td4.html) |
 | [ ] | 5 | 2 févr. · [CM5 Flask 1](cm5.html) | 5 févr. · [TD5 Routes et réponses](td5.html) |

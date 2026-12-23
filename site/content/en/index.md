@@ -14,7 +14,7 @@ Tick a session when you have finished it. Ticks are saved in your browser only.
 | Done | Week | Lecture (Tuesday, 9:30–11:00) | Lab (Friday, 9:30–12:30) |
 |---|---|---|---|
 | [ ] | 1 | 5 Jan · [CM1 Web, open data, Python files](cm1.html) | 8 Jan · [TD1 Python and open data](td1.html) |
-| [ ] | 2 | 12 Jan · [CM2 HTML](cm2.html) | 15 Jan · [TD2 HTML page and form](td2.html) |
+| [ ] | 2 | 12 Jan · [CM2 HTML](cm2.html) | 15 Jan · [TD2 HTML pages, menu and form](td2.html) |
 | [ ] | 3 | 19 Jan · [CM3 CSS](cm3.html) | 22 Jan · [TD3 Responsive CSS](td3.html) |
 | [ ] | 4 | 26 Jan · [CM4 JavaScript and Chart.js](cm4.html) | 29 Jan · [TD4 Data visualisation](td4.html) |
 | [ ] | 5 | 2 Feb · [CM5 Flask 1](cm5.html) | 5 Feb · [TD5 Routes and responses](td5.html) |

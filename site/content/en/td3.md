@@ -4,7 +4,7 @@ title: TD3 · Styling and responsive layout
 
 ## Goal
 
-Style your TD2 page so that it is comfortable on a phone and on a computer.
+Style your three TD2 pages with **one** stylesheet, so that they are comfortable on a phone and on a computer.
 
 **You have succeeded if**: `python check.py` shows twelve `[OK]` and, on a phone width, nothing overflows.
 
@@ -33,7 +33,7 @@ Open them when you need them: each one is a short page. The links are repeated a
 ## Before the session
 
 - [ ] I have read [CM3](cm3.html).
-- [ ] My TD2 page is valid. If not, ask your teacher for a starting page.
+- [ ] My three TD2 pages are finished. If not, ask your teacher for the starting pages.
 
 ## How to work
 
@@ -63,9 +63,9 @@ th, td { }        /* th and td together */
 
 <p class="refs" markdown="1">**Notion:** [CSS rules and selectors](notion-css-rules.html) · **Recipe:** [Readable page and tables](recipe-clean-style.html)</p>
 
-1. Copy `index.html` and the folder `images` from `td2` into `td3`.
-2. Open the folder `td3` in VS Code and the page in your browser.
-3. In `index.html`, inside `<head>`, add:
+1. Copy `index.html`, `sources.html`, `compare.html` and the folder `images` from `td2` into `td3`.
+2. Open the folder `td3` in VS Code and `index.html` in your browser.
+3. In **each of the three pages**, inside `<head>`, add (one stylesheet will style the whole site):
 
 ```html
 <link rel="stylesheet" href="style.css">

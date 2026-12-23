@@ -44,9 +44,14 @@ class Tree(HTMLParser):
         self.stack[-1].text += data.strip()
 
 
-tree = Tree()
-tree.feed(Path("index.html").read_text(encoding="utf-8"))
-page = tree.root
+def load(name):
+    """Read an HTML file and return its tree."""
+    tree = Tree()
+    tree.feed(Path(name).read_text(encoding="utf-8"))
+    return tree.root
+
+
+page = load("index.html")
 
 
 def section(name):
@@ -62,14 +67,27 @@ def check(name, test):
     print(f"[OK] {name}" if ok else f"[  ] {name}")
 
 
+PAGES = {"index.html", "sources.html", "compare.html"}
+
+
+def menu(root):
+    """The addresses of the links in the menu (list inside nav) of a page."""
+    return {a.attrs.get("href") for li in root.all("nav")[0].all("li") for a in li.all("a")}
+
+
+def complete(root):
+    """One h1 in the header, the menu, an h2 in main and a footer with text."""
+    return (len(root.all("h1")) == 1 and len(root.all("header")[0].all("h1")) == 1 and PAGES <= menu(root)
+            and bool(root.all("main")[0].all("h2")) and root.all("footer")[0].words() != "")
+
+
 def labelled(field):
     return any(label.attrs.get("for") == field.attrs.get("id") for label in page.all("label"))
 
 
 check("2A page title", lambda: page.all("title")[0].words() != "" and "TODO" not in page.all("title")[0].words())
 check("2B header with one h1", lambda: len(page.all("h1")) == 1 and len(page.all("header")[0].all("h1")) == 1)
-check("2C nav with a list of 3 internal links", lambda: {"#about", "#figures", "#search"} <= {
-    a.attrs.get("href") for li in page.all("nav")[0].all("li") for a in li.all("a")})
+check("2C menu: a list of links to the 3 pages", lambda: PAGES <= menu(page))
 check("3A section about: h2 and paragraph", lambda: bool(section("about").all("h2") and section("about").all("p")))
 check("3B link to Eurostat", lambda: any("europa.eu" in a.attrs.get("href", "") for a in section("about").all("a")))
 check("3C image with alt text", lambda: any(i.attrs.get("src") == "images/network.svg" and i.attrs.get("alt")
@@ -86,3 +104,8 @@ check("5C number field named year, with label", lambda: any(
     for i in page.all("input")))
 check("5D submit button", lambda: bool(section("search").all("form")[0].all("button")))
 check("6A footer naming the source", lambda: "eurostat" in page.all("footer")[0].words().lower())
+
+check("7A sources.html: header, menu, h2, list of 3 items, footer", lambda: complete(load("sources.html"))
+      and len(load("sources.html").all("main")[0].all("li")) >= 3)
+check("7B compare.html: header, menu, h2, table with 3 rows, footer", lambda: complete(load("compare.html"))
+      and len(load("compare.html").all("main")[0].all("tbody")[0].all("tr")) >= 3)

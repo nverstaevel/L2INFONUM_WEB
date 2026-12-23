@@ -1,7 +1,7 @@
 title: TD
 ---
 - [TD1 · Python et données ouvertes](td1.html)
-- [TD2 · Page HTML et formulaire](td2.html)
+- [TD2 · Pages HTML, menu et formulaire](td2.html)
 - [TD3 · CSS adaptatif](td3.html)
 - [TD4 · Visualisation de données](td4.html)
 - [TD5 · Routes et réponses](td5.html)
